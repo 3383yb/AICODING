@@ -20,7 +20,8 @@
 | 对齐方式 | **左对齐**（FFmpeg PNG 与剪映草稿统一 `align=left` / `alignment=0`） | `build_card_png` / `TextStyle(align=0)` / `qc_video.py: card_align_left` |
 | 字体 | **剪映茶山**（资源 ID `7525742822708808970`，本地 TTF 从剪映字体缓存自动定位） | `resolve_chashan_font_path` / `EffectMeta("剪映茶山")` |
 | 字号 | **剪映 9 号**（`TextStyle(size=9.0)`；FFmpeg PNG **固定 56px / 行距 55px**，由标杆视频像素标定，15 字约占 73% 屏宽，与手工 9 号视觉一致，不随文案长度缩字号） | `CARD_FONT_SIZE_JY` / `CARD_FONT_SIZE_PX` / `CARD_FONT_PITCH_PX` / `qc_video.py: card_font_size_px` |
-| 乐评阐述结构 | 按**主题呈示 → 展开中段 → Coda** 三段式组织卡片递进，在对应卡片显式点明段落身份；每段均须有具体音乐学观察＋听觉翻译 | `jobs/*.json` 编导约束 / `music-style-analyst` 模式 B |
+| 乐评阐述结构 | 自撰模式按**主题呈示 → 展开中段 → Coda** 三段式组织卡片递进，在对应卡片显式点明段落身份；每段均须有具体音乐学观察＋听觉翻译。**用户供稿模式下供稿优先**，不套三段式自撰框架 | `jobs/*.json` 编导约束 / `music-style-analyst` 模式 B |
+| 用户供稿与时间节点对齐（v5） | 供稿格式 `（题）X，（副题）Y，（文）Z`：标题按 `》` 后首个逗号拆两行（句内逗号不拆），钩子取副题，正文按 `。` 切块、按 `：` 识别节点标签并**保留前缀**作为卡片原文与段落起点。AI 只做声学/MIDI 逐小节对时，**一字不改**；先出「文本 ↔ 时间码」对照表审稿，确认后写分镜单。避头/孤字告警只报不改；画面默认**不显示** `in_window_labels` | `music-style-analyst` 模式 C / `video-producer` 严格边界 / `jobs/schubert_moment_musical_3.json` |
 | 曲式时间节点标注 | 三段式乐评可配 `in_window_labels` 双层导听：`bottom_center` 常驻「段落名 · 时间区间」，`top_center` 在段落切换点弹出约 3.5s「段落名 时间码 · 该段内容提要」，与对应首卡同步；时间码口径可选**成片时间**或**原片绝对时间**（成片时间 + `trim_start_sec`，便于对照原始素材）；剪映草稿按 `position` 分设 `text_labels` / `text_form_cues` 两条轨道避免时间重叠 | `normalize_job_v2` / `render_video.py` / `export_jianying_draft.py` |
 | 原片水印/字幕蒙版 | 原片自带台标、水印或外语字幕时，可用 `source_blur_regions`（中心视窗坐标 `{x,y,w,h,sigma}`，可选 `start_sec/end_sec`）做**局部高斯模糊**；成片与剪映草稿同源处理，草稿仍保留可编辑轨道 | `normalize_source_blur_regions` / `render_video.py` / `export_jianying_draft.py: build_blurred_source_video` / `qc_video.py: jianying_source_blur_masks` |
 

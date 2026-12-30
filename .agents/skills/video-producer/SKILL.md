@@ -17,7 +17,7 @@ description: 专注后期剪辑工程、FFmpeg/剪映双轨出片与多维自动
 
 **严格边界**：
 - **不负责**博主参考视频的风格研究与数据归因（交由 `music-style-analyst`）。
-- **不擅自改写**分镜单中的乐评核心文案与选段策略（若发现字数严重溢出、孤字换行或越界，仅做排版提示或请用户确认）。
+- **不擅自改写**分镜单中的乐评核心文案与选段策略（若发现字数严重溢出、孤字换行或越界，仅做排版提示或请用户确认）。**用户供稿版（见 `music-style-analyst` 模式 C）一律一字不改**：含 `引子：` 等前缀、标点与换行；由此产生的避头标点/行首逗号等 `WARN` 属预期告警，记录并报给用户即可，不得为了消除告警而删改文案或降字号。
 - **不擅自修改** `research/specs/style_spec.json` 与 `research/specs/editing_playbook.md`。
 
 ---
@@ -72,7 +72,9 @@ C:\Users\KK\miniforge3\python.exe scripts/render_video.py --job jobs/<piece>.jso
 ```powershell
 C:\Users\KK\miniforge3\python.exe scripts/export_jianying_draft.py --job jobs/<piece>.json
 ```
-剪映草稿轨道结构（自底向上）：`video_main`（可自由左右拖拽微调构图 + 叠化转场）→ `video_matte`（上下黑框遮罩）→ `brand_eyebrow`（像素级品牌贴图）→ `brand_watermark`（像素级水印，片尾同步淡出）→ `text_header_1/2`（原生可编辑标题）→ `text_hook`（原生可编辑钩子）→ `text_cards`（原生可编辑连续文本乐评卡，剪映茶山 9 号、左对齐、自动软换行 ≤15 字/行）→ 可选 `text_labels` / `text_lyrics`。
+剪映草稿轨道结构（自底向上）：`video_main`（可自由左右拖拽微调构图 + 叠化转场）→ `video_matte`（上下黑框遮罩）→ `brand_eyebrow`（像素级品牌贴图）→ `brand_watermark`（像素级水印，片尾同步淡出）→ `text_header_1/2`（原生可编辑标题）→ `text_hook`（原生可编辑钩子）→ `text_cards`（原生可编辑连续文本乐评卡，剪映茶山 9 号、左对齐、自动软换行 ≤15 字/行）→ 可选 `text_labels` / `text_form_cues` / `text_lyrics`。
+
+**同步目录补齐与打开验收**：草稿同步至 `C:\Users\admin\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\<job_name>\` 时，若自包含草稿目录含 `assets/`，须一并复制该子目录，避免剪映按相对路径解析 overlay 时丢素材；同步副本的 `draft_meta_info.json` 中 `draft_fold_path` 指向同步目录，而 `draft_content.json` 的素材路径为绝对路径，两者均须存在。用户要求在剪映中打开草稿时，启动 `JianyingPro.exe` 后在首页「本地草稿」双击对应条目，并核对：顶部草稿名、右侧草稿参数（路径/时长/分辨率）、时间线轨道与卡片文案、预览无「素材文件未找到」提示；若剪映已打开旧版草稿需重启或重新进入草稿页刷新。
 
 ### 阶段 3：多维自动质检 + 必须实际看图
 **禁止只看退出码就宣告完成**，必须执行自动质检并实际查验图像：

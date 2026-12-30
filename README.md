@@ -49,7 +49,7 @@ C:\Users\KK\miniforge3\python.exe scripts/preprocess.py --input-dir research/ref
 
 ### 2. 剪辑一条新的演奏视频（先编导下单 → 后渲染质检）
 1. 将新演奏视频放入 `production/raw_footage/`。
-2. **分析助手对话**（模式 B）：读取新素材与 `research/specs/` 最新规范，生成单曲分镜单 `jobs/<曲目>.json`。
+2. **分析助手对话**（模式 B）：读取新素材与 `research/specs/` 最新规范，生成单曲分镜单 `jobs/<曲目>.json`。若你已有完整题名/钩子/乐评供稿，改用**模式 C**：只做供稿解析与声学/MIDI 时间节点对齐，文案一字不改。
 3. 你审一遍 `jobs/<曲目>.json` 里的掐段时长、标题钩子与每张乐评卡片文案。
 4. **剪辑助手对话**（`video-producer`）：读取 `jobs/<曲目>.json` 执行渲染导出并完成抽帧视觉质检，成片输出至 `production/output/`。
 
