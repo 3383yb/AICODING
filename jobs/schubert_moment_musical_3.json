@@ -1,0 +1,89 @@
+{
+  "job_name": "schubert_moment_musical_3",
+  "style_spec": "research/specs/style_spec.json",
+  "input_video": "production/raw_footage/12月30日(1).mp4",
+  "output_video": "production/output/schubert_moment_musical_3_1080x1920.mp4",
+  "work_dir": "production/work/schubert_moment_musical_3_render",
+  "fps": 29,
+  "director_notes": {
+    "piece_type": "舒伯特《F小调第三音乐瞬间》Op.94, D.780 No.3（钢琴独奏实拍；曲名由用户提供并已用 Mutopia 权威 MIDI 逐小节核对确认）",
+    "form_structure": "曲目与文案均由用户提供：标题『舒伯特《F小调第三音乐瞬间》 / Op.94, D.780 No.3』、钩子『风过铃梢，轻愁的小舞步』、6 个按『。』切分的乐评文字块，且保留『引子：』『主题A：』『插部B：』『再现主题A：』『尾声：』等冒号前缀作为段落起点。时间对齐依据：下载 Mutopia 权威 MIDI（D.780 No.3，2/4，77 小节，1059 音符）与音频逐小节比对，并与 0.5s RMS 力度曲线、音高/调性证据交叉验证，边界误差 <0.2s。引子 bar1–2（1.90–4.75s，F3 持续低音 + 柱式骨架，−40dB）；主题A bar3–18（4.75–27.60s，f 小调跳跃音型两遍呈示）；插部B bar19–34（27.60–50.50s，低音转降 A、晴光铺开）；全曲小高潮 bar35–50（50.50–73.40s，属音 C 托底、两次最强峰 −20.1dB@49.5s 与 −22.3dB@60.5s）；再现主题A bar51–64（73.40–93.40s，bar51 起主题原样回归、力度收薄至 −35dB）；尾声 bar65–77（93.40–112.05s，出现 A♮/D♮/E♮ 转 F 大调收束，112.0s 末音）。卡片文字一字不改，每行≤15可见字、左对齐、剪映茶山9号、无硬回车。",
+    "pacing_rationale": "掐段 1.85–113.840s（111.99s，终点内收 14ms 以兼容剪映素材毫秒级取整），起点前留 0.05s 完整保住 1.90s 起音；片尾 1.6s 随自然余韵淡黑，水印同步淡出。源片均值 -33.1 dB / 峰值 -8.9 dB，响度 I=-13.5/TP=-0.8/LRA=11。6 张卡片起点严格落在对应段落的原片绝对时间（换算为成片时间 = 原片 − 1.85s）：0.00 / 2.90 / 25.75 / 48.65 / 71.55 / 91.55；画面上不显示时间节点标（in_window_labels 清空），时间对齐仅体现为卡片切换时刻。保留原文前缀时，卡 3 与卡 5 在自动软换行下各有一条避头标点提示（第 2 行以逗号起），按『不改用户一个字』原则未作删改。",
+    "crop_rationale": "原片 1440×1080（4:3，29.97fps）、单镜头长镜（0.28 阈值仅 1 刀 @9.476s；0.15 阈值 9 刀，约 4.74 次/分），钢琴家位于画面右侧、手部特写横跨画面中下部。标准 1080×800（1.35:1）视窗若按高度 scale=-2:800 仅得 1066px 宽，不足 1080px，故采用 cover 宽度优先适配：缩放至 1080×810 后纵向居中裁去 10px（crop_y_ratio=0.5，横向无需裁切，crop_x_ratio=0.5）。双轨构图一致；原片无台标、水印或字幕，不需要 source_blur_regions。"
+  },
+  "trim_start_sec": 1.85,
+  "trim_end_sec": 113.840,
+  "crop_x_ratio": 0.5,
+  "crop_y_ratio": 0.5,
+  "fade_out_sec": 1.6,
+  "audio_loudnorm": {
+    "enabled": true,
+    "I": -13.5,
+    "TP": -0.8,
+    "LRA": 11.0
+  },
+  "header": {
+    "eyebrow": "音乐：心灵的避风港",
+    "title_line_1": "舒伯特《F小调第三音乐瞬间》",
+    "title_line_2": "Op.94, D.780 No.3"
+  },
+  "watermark": {
+    "enabled": true,
+    "at_symbol": "@",
+    "line_1": "我爱肖邦",
+    "line_2": "1970",
+    "fade_with_outro": true
+  },
+  "hook_overlay": {
+    "text": "风过铃梢，轻愁的小舞步",
+    "start_sec": 0.0,
+    "end_sec": 17.0,
+    "exit_style": "wipe",
+    "fade_out_sec": 0.5
+  },
+  "source_blur_regions": [],
+  "in_window_labels": [],
+  "cards_timing": {
+    "wipe_in_sec": 0.55,
+    "wipe_out_sec": 0.35
+  },
+  "cards": [
+    {
+      "text": "引子：两小节立住骨架。",
+      "start_sec": 0.0,
+      "end_sec": 2.90,
+      "style": "yellow"
+    },
+    {
+      "text": "主题A：f小调主题轻巧跳跃，一问一答，诙谐中藏着克制忧郁。",
+      "start_sec": 2.90,
+      "end_sec": 25.75,
+      "style": "yellow"
+    },
+    {
+      "text": "插部B：转入降A大调，晴光铺开，旋律舒展，短暂明亮喘息。",
+      "start_sec": 25.75,
+      "end_sec": 48.65,
+      "style": "yellow"
+    },
+    {
+      "text": "全曲小高潮，属音托底，和声色彩转浓。",
+      "start_sec": 48.65,
+      "end_sec": 71.55,
+      "style": "yellow"
+    },
+    {
+      "text": "再现主题A：主题归来，力度收薄，云淡风轻回望。",
+      "start_sec": 71.55,
+      "end_sec": 91.55,
+      "style": "yellow"
+    },
+    {
+      "text": "尾声：从小调滑入大调收束，一声轻叹，温柔落定余韵。",
+      "start_sec": 91.55,
+      "end_sec": 110.20,
+      "style": "yellow"
+    }
+  ],
+  "publish_caption": "风过铃梢，轻愁的小舞步——舒伯特《F小调第三音乐瞬间》Op.94, D.780 No.3。两小节引子立住骨架，f 小调主题轻巧跳跃、一问一答，诙谐里藏着克制的忧郁；插部转入降 A 大调，晴光铺开，短暂明亮喘息，随后属音托底把和声色彩推至全曲小高潮；主题归来时力度收薄，云淡风轻地回望，尾声从小调滑入大调收束，一声轻叹，温柔落定。\n\n#舒伯特 #音乐瞬间 #古典音乐 #钢琴 #乐评导听 #钢琴独奏"
+}
