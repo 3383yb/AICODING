@@ -1,0 +1,166 @@
+{
+  "job_name": "debussy_preludes",
+  "style_spec": "research/specs/style_spec.json",
+  "input_video": "production/raw_footage/486350750-1-160.mp4",
+  "output_video": "production/output/debussy_preludes_1080x1920.mp4",
+  "work_dir": "production/work/debussy_preludes_render",
+  "fps": 29,
+  "director_notes": {
+    "piece_type": "德彪西《前奏曲》第一册第八首《亚麻色头发的少女》（La Fille aux cheveux de lin）钢琴曲乐评",
+    "form_structure": "曲目核对：画面前段『VIII...』编号卡与尾段法语字幕 « ... La Fille aux cheveux de lin » 共同指向第一册第八首；片头 « ... Ce qu'a vu le vent d'Ouest » 属前曲信息，不作主线。音频精细复核：原片 13.55s 存在独立钢琴起音（≈559 Hz，降D5），16.13s 才是连续主题起音；因此掐段起点前移至 13.4s，完整保留开头音节，掐除 0–13.4s 与 154.3–176.2s 静音，输出 140.9s。8 张纯黄乐评卡按『主题呈示（卡1-3）→ 展开中段（卡4-6）→ Coda（卡7-8）』三段式阐述，每行≤15可见汉字、左对齐、剪映茶山9号、无硬回车。",
+    "pacing_rationale": "响度按本机 FFmpeg 9.1 校准为 I=-13.0/TP=-0.8/LRA=11；纯黄乐评卡对应标杆经典乐评范式。按用户要求新增曲式时间节点标注，时间码统一采用**原片绝对时间**（成片时间 + trim_start_sec 13.4s，四舍五入到整秒）：视窗底部常驻当前段落名与原片时间区间（主题呈示 00:13–01:04 / 展开中段 01:04–01:54 / Coda 01:54–02:34），段落切换瞬间视窗顶部弹出该节点原片时间码与该段内容提要（约3.5s，淡入淡出），与卡1/卡4/卡7 的三段式乐评同步；片尾 1.6s 随尾音淡黑，水印同步淡出。",
+    "crop_rationale": "原片 3:2 横屏、29.97fps、单镜头，视窗 1.35:1 cover 取 crop_x_ratio=0.50。原片自带右上角 festival® 台标与左上角『@我爱首都 1970』水印，本版已通过 source_blur_regions 做局部高斯模糊蒙版（成片与剪映草稿同源处理）；法语字幕 « ... La Fille aux cheveux de lin » 实际仅出现在原片 162s 后的静音尾段，当前掐段 154.3s 已排除，如后续延长掐段可按同样方式在 source_blur_regions 增加带 start_sec/end_sec 的下方字幕蒙版区域。"
+  },
+  "trim_start_sec": 13.4,
+  "trim_end_sec": 154.3,
+  "crop_x_ratio": 0.5,
+  "fade_out_sec": 1.6,
+  "audio_loudnorm": {
+    "enabled": true,
+    "I": -13.0,
+    "TP": -0.8,
+    "LRA": 11.0
+  },
+  "header": {
+    "eyebrow": "音乐：心灵的避风港",
+    "title_line_1": "德彪西《前奏曲》",
+    "title_line_2": "《亚麻色头发的少女》"
+  },
+  "watermark": {
+    "enabled": true,
+    "at_symbol": "@",
+    "line_1": "我爱肖邦",
+    "line_2": "1970",
+    "fade_with_outro": true
+  },
+  "hook_overlay": {
+    "text": "他把一首诗的名字，藏在最后一个音之后",
+    "start_sec": 0.0,
+    "end_sec": 17.0,
+    "exit_style": "wipe",
+    "fade_out_sec": 0.5
+  },
+  "source_blur_regions": [
+    {
+      "x": 830,
+      "y": 15,
+      "w": 250,
+      "h": 130,
+      "sigma": 22.0,
+      "note": "原片右上角 festival® 台标"
+    },
+    {
+      "x": 0,
+      "y": 25,
+      "w": 245,
+      "h": 180,
+      "sigma": 22.0,
+      "note": "原片左上角 @我爱首都 1970 水印"
+    }
+  ],
+  "in_window_labels": [
+    {
+      "text": "主题呈示 00:13 · 五声音阶缓缓歌唱",
+      "start_sec": 0.3,
+      "end_sec": 4.0,
+      "position": "top_center",
+      "color_hex": "#F6F338",
+      "fade_sec": 0.35
+    },
+    {
+      "text": "展开中段 01:04 · 明暗与呼吸层层推进",
+      "start_sec": 50.5,
+      "end_sec": 54.0,
+      "position": "top_center",
+      "color_hex": "#F6F338",
+      "fade_sec": 0.35
+    },
+    {
+      "text": "Coda 01:54 · 渐弱至几乎听不见",
+      "start_sec": 101.0,
+      "end_sec": 104.5,
+      "position": "top_center",
+      "color_hex": "#F6F338",
+      "fade_sec": 0.35
+    },
+    {
+      "text": "主题呈示 · 00:13–01:04",
+      "start_sec": 0.0,
+      "end_sec": 50.5,
+      "position": "bottom_center",
+      "color_hex": "#FFFFFF",
+      "fade_sec": 0.25
+    },
+    {
+      "text": "展开中段 · 01:04–01:54",
+      "start_sec": 50.5,
+      "end_sec": 101.0,
+      "position": "bottom_center",
+      "color_hex": "#FFFFFF",
+      "fade_sec": 0.25
+    },
+    {
+      "text": "Coda · 01:54–02:34",
+      "start_sec": 101.0,
+      "end_sec": 140.9,
+      "position": "bottom_center",
+      "color_hex": "#FFFFFF",
+      "fade_sec": 0.25
+    }
+  ],
+  "cards_timing": {
+    "wipe_in_sec": 0.55,
+    "wipe_out_sec": 0.35
+  },
+  "cards": [
+    {
+      "text": "主题呈示：德彪西《前奏曲》第一册第八首《亚麻色头发的少女》。",
+      "start_sec": 0.8,
+      "end_sec": 17.5,
+      "style": "yellow"
+    },
+    {
+      "text": "降D大调五声音阶旋律缓缓展开，像一句轻声念出的古老歌谣。",
+      "start_sec": 17.5,
+      "end_sec": 34.0,
+      "style": "yellow"
+    },
+    {
+      "text": "左手柔和和弦托住拍子，右手只管歌唱，声部互不争夺。",
+      "start_sec": 34.0,
+      "end_sec": 50.5,
+      "style": "yellow"
+    },
+    {
+      "text": "展开中段：力度始终克制，靠明暗与呼吸层层推进。",
+      "start_sec": 50.5,
+      "end_sec": 67.0,
+      "style": "yellow"
+    },
+    {
+      "text": "和声不急于解决，色彩在半音之间游移，温柔里藏着层次。",
+      "start_sec": 67.0,
+      "end_sec": 84.0,
+      "style": "yellow"
+    },
+    {
+      "text": "踏板把泛音连成淡金色的光，指尖仍要清晰，含糊一分便失了干净。",
+      "start_sec": 84.0,
+      "end_sec": 101.0,
+      "style": "yellow"
+    },
+    {
+      "text": "Coda：勒孔特·德·利尔的诗化作音色，不描摹情节。",
+      "start_sec": 101.0,
+      "end_sec": 119.0,
+      "style": "yellow"
+    },
+    {
+      "text": "尾声渐弱到几乎听不见，像她转身走远；曲名留在最后，交给想象。",
+      "start_sec": 119.0,
+      "end_sec": 138.9,
+      "style": "yellow"
+    }
+  ],
+  "publish_caption": "德彪西《前奏曲》第一册（Préludes, Livre I，1910 年出版）共十二首，第八首即 « ... La Fille aux cheveux de lin »《亚麻色头发的少女》。标题取自法国象征主义诗人勒孔特·德·利尔的同名诗，德彪西照例把曲名置于乐谱末尾，加引号与省略号，仿佛不愿用文字替听众提前设定画面。乐曲以降 D 大调的五声音阶写成，旋律朴素如民谣：主题呈示时左手柔和的和弦托住右手歌唱性的线条，声部彼此退让；展开中段没有戏剧性起伏，只依靠极其细微的明暗、和声色彩与呼吸推进，踏板把泛音连成朦胧光晕，却仍要求指尖利落；进入 Coda，力度渐弱至几乎听不见，像少女转身走远，标题留在最后，恰好交给听者自己命名。它与第二册第七首《西风所见》恰成两极：同是「标题后置」的意象练习，一者翻卷如风暴，一者静止如呼吸。\n\n#古典音乐 #德彪西 #前奏曲 #亚麻色头发的少女 #钢琴 #印象主义"
+}

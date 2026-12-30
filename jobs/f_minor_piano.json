@@ -1,0 +1,101 @@
+{
+  "job_name": "f_minor_piano",
+  "style_spec": "research/specs/style_spec.json",
+  "input_video": "production/raw_footage/12月30日(1).mp4",
+  "output_video": "production/output/f_minor_piano_1080x1920.mp4",
+  "work_dir": "production/work/f_minor_piano_render",
+  "fps": 29,
+  "director_notes": {
+    "piece_type": "f 小调钢琴独奏实拍（曲目与作曲家待用户确认，暂不写入作品编号与典故）",
+    "form_structure": "曲目核对：素材无片头字幕、无台标、无外语字幕，画面为黑底燕尾服白领结钢琴家独奏（卷发侧颜与手部首尾特写，形象疑似年轻时期的 Evgeny Kissin，待确认）。声学分析：0–1.90s 静音，1.90s 起第一个钢琴音，112.0s 落最后音后余韵衰减至 113.854s；主调 f 小调，大量半音化经过音与装饰音，约 27–48s 转向关系大调降 A 大调色彩，48–54s 与 60–66s 出现两次力度高峰，70s 后回落渐弱收尾。已下载肖邦《f 小调圆舞曲》Op.70 No.2 MIDI 做音级分布比对，Eb/G 占比与音频明显不吻合，故排除该曲，不冒然写死曲名。本版按用户要求改为**偏学术曲式分析**口吻：8 张纯黄乐评卡沿『主题呈示（卡1-3）→ 展开中段（卡4-6）→ Coda（卡7-8）』的功能布局递进，聚焦调性确立、问答乐句与半音化修饰、关系大调对置、动机拆分与模进、结构高点与终止延宕、动机缩减及主和弦归位；每行≤15可见汉字、左对齐、剪映茶山9号、无硬回车。",
+    "pacing_rationale": "掐段 1.85–113.840s（111.99s，终点内收 14ms 以兼容剪映素材毫秒级取整），起点前留 0.05s 完整保住 1.90s 起音；片尾 1.6s 随自然余韵淡黑，水印同步淡出。源片均值 -33.1 dB / 峰值 -8.9 dB，动态偏轻，响度 I=-13.5/TP=-0.8/LRA=11（沿用本机 FFmpeg 9.1 对标杆 -16.2 dB 的校准口径）。按用户要求本版去掉全部时间节点标注（in_window_labels 清空），视窗保持纯净，仅由 8 张乐评卡自身的段落起句承载曲式结构。",
+    "crop_rationale": "原片 1440×1080（4:3，29.97fps）、单镜头长镜（0.28 阈值仅 1 刀 @9.476s；0.15 阈值 9 刀，约 4.74 次/分），钢琴家位于画面右侧、手部特写横跨画面中下部。标准 1080×800（1.35:1）视窗若按高度 scale=-2:800 仅得 1066px 宽，不足 1080px，故采用 cover 宽度优先适配：缩放至 1080×810 后纵向居中裁去 10px（crop_y_ratio=0.5，横向无需裁切，crop_x_ratio=0.5）。video-producer 已在 render_video.py / export_jianying_draft.py / video_common.py 新增通用 cover 缩放与 crop_y_ratio 支持，双轨构图一致。原片无台标、水印或字幕，不需要 source_blur_regions。"
+  },
+  "trim_start_sec": 1.85,
+  "trim_end_sec": 113.840,
+  "crop_x_ratio": 0.5,
+  "crop_y_ratio": 0.5,
+  "fade_out_sec": 1.6,
+  "audio_loudnorm": {
+    "enabled": true,
+    "I": -13.5,
+    "TP": -0.8,
+    "LRA": 11.0
+  },
+  "header": {
+    "eyebrow": "音乐：心灵的避风港",
+    "title_line_1": "f 小调钢琴曲",
+    "title_line_2": "钢琴独奏 · 乐评导听"
+  },
+  "watermark": {
+    "enabled": true,
+    "at_symbol": "@",
+    "line_1": "我爱肖邦",
+    "line_2": "1970",
+    "fade_with_outro": true
+  },
+  "hook_overlay": {
+    "text": "一个动机如何铺陈、转调，收束为一整段乐思",
+    "start_sec": 0.0,
+    "end_sec": 17.0,
+    "exit_style": "wipe",
+    "fade_out_sec": 0.5
+  },
+  "source_blur_regions": [],
+  "in_window_labels": [],
+  "cards_timing": {
+    "wipe_in_sec": 0.55,
+    "wipe_out_sec": 0.35
+  },
+  "cards": [
+    {
+      "text": "主题呈示：f小调以主和弦定调，短促动机在上方声部起句。",
+      "start_sec": 0.8,
+      "end_sec": 13.5,
+      "style": "yellow"
+    },
+    {
+      "text": "主题乐句以问答结构对称地铺陈，半音化经过音不断修饰骨干音。",
+      "start_sec": 13.5,
+      "end_sec": 26.0,
+      "style": "yellow"
+    },
+    {
+      "text": "降A大调作为关系大调正式引入，主题移调后色彩转明。",
+      "start_sec": 26.0,
+      "end_sec": 38.0,
+      "style": "yellow"
+    },
+    {
+      "text": "展开中段：主题动机被拆分模进，乐句逐层扩展并趋于昂扬。",
+      "start_sec": 38.0,
+      "end_sec": 50.0,
+      "style": "yellow"
+    },
+    {
+      "text": "两次强奏形成两处鲜明结构高点，强奏之间留有呼吸与张力缓冲。",
+      "start_sec": 50.0,
+      "end_sec": 62.0,
+      "style": "yellow"
+    },
+    {
+      "text": "半音化和声持续延宕主和弦回归，终止迟迟不落，张力维持悬置。",
+      "start_sec": 62.0,
+      "end_sec": 78.0,
+      "style": "yellow"
+    },
+    {
+      "text": "Coda：主题动机仅留短碎片，呈示材料在尾声中被收束。",
+      "start_sec": 78.0,
+      "end_sec": 94.0,
+      "style": "yellow"
+    },
+    {
+      "text": "f小调主和弦在极轻处缓缓落下，调性归位，余韵仍留未竟之感。",
+      "start_sec": 94.0,
+      "end_sec": 110.5,
+      "style": "yellow"
+    }
+  ],
+  "publish_caption": "从曲式功能看这段 f 小调钢琴独奏：主题呈示以主和弦定调，问答式乐句配半音化经过音，随后移入关系大调降 A 形成调性对置；展开中段对动机作拆分与模进，两次强奏构成结构支点，半音化和声延宕终止；Coda 将动机缩减为碎片，最终由主和弦完成调性归位。视频只做可听证的曲式分析，不替作品安上未经核实的曲名——若你认出这支曲子与演奏版本，欢迎在评论区补上作曲家与作品编号，下期可据此补一版带史实与典故的完整乐评。\n\n#古典音乐 #钢琴 #曲式分析 #f小调 #乐评导听 #钢琴独奏"
+}

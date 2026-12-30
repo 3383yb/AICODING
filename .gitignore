@@ -1,0 +1,21 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Heavy source & derived media (regenerate via scripts/ from raw_footage + jobs)
+production/raw_footage/
+production/work/
+production/output/
+research/cache/
+research/reference_videos/
+*.mp4
+*.wav
+*.f32
+*.mid
+*.miora
+*.jpg
+*.srt
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

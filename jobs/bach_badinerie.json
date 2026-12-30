@@ -1,0 +1,64 @@
+{
+  "job_name": "bach_badinerie",
+  "style_spec": "research/specs/style_spec.json",
+  "input_video": "production/raw_footage/J.S. Bach - Suite No. 2 - Badinerie - Philharmonia (1080p, h264).mp4",
+  "output_video": "production/output/bach_badinerie_1080x1920.mp4",
+  "work_dir": "production/work/bach_badinerie_render",
+  "director_notes": {
+    "piece_type": "巴洛克快板独奏炫技（b小调第二管弦乐组曲终曲）",
+    "pacing_rationale": "全曲约 83 秒，跳过前 2.6s 静音准备并收尾于 85.4s 自然终止式，8 张鉴赏卡均分节奏约 10s/卡，兼顾长笛十六分音符轻快律动与阅读舒适度。",
+    "crop_rationale": "横向演出原片中独奏长笛手偏左，取 crop_x_ratio=0.33 保留长笛手主体与后景弦乐层次。"
+  },
+  "trim_start_sec": 2.6,
+  "trim_end_sec": 85.4,
+  "crop_x_ratio": 0.33,
+  "fade_out_sec": 1.8,
+  "audio_loudnorm": {
+    "enabled": true,
+    "I": -13.0,
+    "TP": -1.0,
+    "LRA": 11.0
+  },
+  "header": {
+    "eyebrow": "音乐：心灵的避风港",
+    "title_line_1": "巴赫《第二管弦乐组曲》",
+    "title_line_2": "第七乐章《谐谑曲》"
+  },
+  "watermark": {
+    "enabled": true,
+    "at_symbol": "@",
+    "line_1": "我爱肖邦",
+    "line_2": "1970"
+  },
+  "hook_overlay": {
+    "text": "巴洛克时代最灵动的长笛名曲",
+    "start_sec": 0.0,
+    "end_sec": 15.0,
+    "fade_out_sec": 0.5
+  },
+  "cards_timing": {
+    "first_card_start_sec": 0.8,
+    "last_card_end_sec": 80.8,
+    "wipe_in_sec": 0.55,
+    "wipe_out_sec": 0.35
+  },
+  "cards": [
+    "巴赫于1738年前后在莱比锡创作《b小调第二管弦乐组曲》，全曲共七个乐章，以终曲《谐谑曲》最为著名",
+    "法语“Badinerie”意为戏谑与玩笑，整首乐曲轻盈灵动，如精灵在弦乐间跳跃穿梭",
+    "虽采用常显忧郁的b小调写成，却毫无沉重之感，反而在明快的二拍子中透出克制的俏皮",
+    "巴赫以独奏长笛领衔，搭配精简的弦乐队与通奏低音，让清晰剔透的笛声始终占据焦点",
+    "绵密流转的十六分音符与大跨度跳进接连不断，被公认为巴洛克长笛文献中最具代表性的炫技名篇",
+    "长笛与低音弦乐彼此呼应、你追我赶，宛如一场机智而优雅的巴洛克沙龙对话",
+    "短短一分半钟内毫无冗余之笔，将理性严谨的对位法化作扑面而来的愉悦与生命力",
+    "近三百年来，这支轻快如风的《谐谑曲》始终是古典音乐史上最令人会心一笑的永恒经典"
+  ],
+  "fonts": {
+    "eyebrow": "C:\\Windows\\Fonts\\STXINGKA.TTF",
+    "title": "C:\\Windows\\Fonts\\msyhbd.ttc",
+    "hook": "C:\\Windows\\Fonts\\msyhbd.ttc",
+    "watermark": "C:\\Windows\\Fonts\\STXINGKA.TTF",
+    "watermark_year": "C:\\Windows\\Fonts\\simkai.ttf",
+    "card": "C:\\Windows\\Fonts\\SIMLI.TTF",
+    "card_fallback": "C:\\Windows\\Fonts\\STKAITI.TTF"
+  }
+}

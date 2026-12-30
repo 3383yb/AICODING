@@ -1,0 +1,38 @@
+{
+  "source_video": "research/reference_videos/《牛忙》.mp4",
+  "source_timestamp_sec": 146.53,
+  "center_window_mean_rgb": 10.46,
+  "watermark_peak_p992": 255.0,
+  "canvas": {
+    "width": 1080,
+    "height": 1920
+  },
+  "eyebrow": {
+    "file": "production/assets/brand_eyebrow.png",
+    "text": "音乐：心灵的避风港",
+    "canvas_x": 76,
+    "canvas_y": 207,
+    "width": 342,
+    "height": 50,
+    "fg_hex": "#FFEF40",
+    "bg_measured_rgb": [
+      13.0,
+      14.0,
+      17.0
+    ]
+  },
+  "watermark": {
+    "file": "production/assets/brand_watermark.png",
+    "text": "@我爱肖邦 / 1970",
+    "canvas_x": 78,
+    "canvas_y": 536,
+    "width": 135,
+    "height": 61,
+    "bg_measured_rgb": [
+      11.0,
+      12.0,
+      15.0
+    ],
+    "fg_lum_p90": 243.0
+  }
+}

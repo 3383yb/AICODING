@@ -1,0 +1,99 @@
+{
+  "job_name": "mozart_menuett",
+  "style_spec": "research/specs/style_spec.json",
+  "input_video": "production/raw_footage/W.A. Mozart «Eine kleine Nachtmusik» KV 525, III. Menuett – Swiss Orchestra.mp4",
+  "output_video": "production/output/mozart_menuett_1080x1920.mp4",
+  "work_dir": "production/work/mozart_menuett_render",
+  "fps": 29,
+  "director_notes": {
+    "piece_type": "古典主义室内弦乐舞曲（G大调《弦乐小夜曲》KV 525 第三乐章《小步舞曲》）",
+    "form_structure": "三部曲式 A-B-A'（以裁剪后输出时间轴计）：A段小步舞曲 G大调 0.4–38.8s；B段三声中部 D大调 39.2–87.1s；A'段小步舞曲再现 G大调 88.3–126.4s（原片 89.12–90.32s 有清晰乐段呼吸）。",
+    "pacing_rationale": "全片 127.8s（原片 2.0–129.8s），保留原片 33 刀实拍多机位节奏，跳过开头 2.0s 黑场静默并随尾音自然淡出 1.6s。采用双色曲式映射（明黄 #F6F024 对应 A/A' 小步舞曲，冰蓝 #CCE3F1 对应 B 三声中部）+ 8 张乐评卡（均停 ~15.6s/卡），画面内不叠加曲式段标以保持演奏视窗纯净。",
+    "crop_rationale": "原片 1920x1080 全场无内置字幕、无黑边；指挥近景与乐团全景均居中构图，弦乐声部对称分布，取 crop_x_ratio=0.50 可稳健囊括指挥与核心弦乐声部。"
+  },
+  "trim_start_sec": 2.0,
+  "trim_end_sec": 129.8,
+  "crop_x_ratio": 0.5,
+  "fade_out_sec": 1.6,
+  "audio_loudnorm": {
+    "enabled": true,
+    "I": -12.0,
+    "TP": -0.7,
+    "LRA": 7.0
+  },
+  "header": {
+    "eyebrow": "音乐：心灵的避风港",
+    "title_line_1": "莫扎特《弦乐小夜曲》",
+    "title_line_2": "第三乐章《小步舞曲》"
+  },
+  "watermark": {
+    "enabled": true,
+    "at_symbol": "@",
+    "line_1": "我爱肖邦",
+    "line_2": "1970",
+    "fade_with_outro": true
+  },
+  "hook_overlay": {
+    "text": "三拍子里，藏着维也纳最优雅的夏夜",
+    "start_sec": 0.0,
+    "end_sec": 16.0,
+    "exit_style": "wipe",
+    "fade_out_sec": 0.5
+  },
+  "in_window_labels": [],
+  "cards_timing": {
+    "wipe_in_sec": 0.55,
+    "wipe_out_sec": 0.35
+  },
+  "cards": [
+    {
+      "text": "1787年夏，莫扎特写下《弦乐小夜曲》，第三乐章正是家喻户晓的《小步舞曲》。",
+      "start_sec": 0.8,
+      "end_sec": 15.5,
+      "style": "yellow"
+    },
+    {
+      "text": "小步舞曲源自宫廷礼舞，三拍子本该端庄克制，莫扎特却用附点节奏赋予它明快弹性。",
+      "start_sec": 15.5,
+      "end_sec": 28.0,
+      "style": "yellow"
+    },
+    {
+      "text": "听前后乐句的强弱对照：齐奏时神采飞扬，弱奏时如微微欠身致意，分寸恰到好处。",
+      "start_sec": 28.0,
+      "end_sec": 39.2,
+      "style": "yellow"
+    },
+    {
+      "text": "乐曲转入D大调三声中部，第一小提琴唱出连绵柔美的旋律，色彩瞬间由明亮转为温润。",
+      "start_sec": 39.5,
+      "end_sec": 56.0,
+      "style": "ice_blue"
+    },
+    {
+      "text": "中低音弦乐在下方轻柔托住拍点，毫无炫技喧哗，宛如维也纳夏夜庭院里拂过的微风。",
+      "start_sec": 56.0,
+      "end_sec": 72.5,
+      "style": "ice_blue"
+    },
+    {
+      "text": "这段舒缓主题反复回旋，像舞步间隙的一次深呼吸，让浮躁的心绪随弓弦慢慢安宁。",
+      "start_sec": 72.5,
+      "end_sec": 87.8,
+      "style": "ice_blue"
+    },
+    {
+      "text": "短暂停顿后，G大调小步舞曲再度归来，工整的三部对称结构让听觉瞬间豁然开朗。",
+      "start_sec": 88.3,
+      "end_sec": 107.0,
+      "style": "yellow"
+    },
+    {
+      "text": "生活虽有波折，莫扎特却把最清澈的秩序留给音乐，这正是古典之美历久弥新的力量。",
+      "start_sec": 107.0,
+      "end_sec": 125.5,
+      "style": "yellow"
+    }
+  ],
+  "publish_caption": "1787年8月10日，莫扎特在维也纳创作歌剧《唐·乔万尼》的间隙，完成了这首流芳百世的《G大调弦乐小夜曲》（KV 525）。鲜为人知的是，它在莫扎特自己的作品目录中原本记有五个乐章，但第一首《小步舞曲》手稿后来神秘遗失，我们今天听到的第三乐章，其实是当年保留下来的第二首小步舞曲。\n\n本版由瑞士管弦乐团（Swiss Orchestra）现场演绎，弓法利落弹性十足，把G大调的明快礼节感与D大调三声中部的温润歌唱性对比得清清楚楚。三分钟里没有一丝冗余，听完心绪自然舒展。\n\n#古典音乐 #莫扎特 #弦乐小夜曲 #小步舞曲 #室内乐"
+}

@@ -1,0 +1,416 @@
+{
+  "schema_version": "2.0",
+  "style_name": "vertical_classical_music_card_v2_faithful",
+  "replication_policy": "100_percent_faithful_to_creator_measured_defaults",
+  "creator_identity": {
+    "watermark_text": "@我爱肖邦 / 1970",
+    "eyebrow_text": "音乐：心灵的避风港",
+    "platform": "WeChat Channels (微信视频号)"
+  },
+  "sample_basis": {
+    "video_count": 10,
+    "deduplicated": true,
+    "duplicate_note": "《牛忙》.mp4 (video_4aa029) is byte-identical to legacy baseline video_xWT111_1080x1920; upgraded in-place to 1 dossier.",
+    "channel_data_file": "research/channel_data/视频号数据.csv",
+    "matched_csv_rows": 10,
+    "comments_status": "empty_pending",
+    "blind_deconstruction_completed_before_csv": true,
+    "source_videos": [
+      "video_6f74ca",
+      "Messiah_b21716",
+      "c_7effa2",
+      "video_4aa029",
+      "D_c93002",
+      "C_a829ac",
+      "video_511c6b",
+      "video_e7ade4",
+      "video_838f8b",
+      "video_2317fb"
+    ]
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "aspect_ratio": "9:16",
+    "fps": 29.0,
+    "fps_observed_distribution": {
+      "29.0": 7,
+      "30.0": 3
+    },
+    "video_codec": "h264",
+    "pix_fmt": "yuv420p",
+    "bitrate_kbps_range": [544.3, 1346.9],
+    "bitrate_kbps_median": 965.0,
+    "background_colors": {
+      "top_bar_hex": "#0D1112",
+      "bottom_bar_hex": "#060A0B",
+      "observed_top_bar_range": ["#000405", "#191D20"],
+      "observed_bottom_bar_range": ["#000405", "#13181B"]
+    },
+    "layout_regions": {
+      "top_header_bar": {
+        "y_start": 0,
+        "y_end": 484,
+        "height_px": 485,
+        "height_ratio": 0.2526,
+        "observed_y_end_standard_9_of_10": [480, 507]
+      },
+      "center_video_window": {
+        "x_start": 0,
+        "x_end": 1079,
+        "y_start": 485,
+        "y_end": 1284,
+        "width_px": 1080,
+        "height_px": 800,
+        "height_ratio": 0.4167,
+        "effective_aspect_ratio": "1.35:1",
+        "fit_mode": "cover_center_crop",
+        "observed_height_px_standard_9_of_10": [786, 810]
+      },
+      "bottom_caption_zone": {
+        "y_start": 1285,
+        "y_end": 1474,
+        "height_px": 190,
+        "height_ratio": 0.099,
+        "note": "Observed bottom commentary text sits primarily within y=1308..1474 (2-3 lines typical, up to 4-5 lines on dense cards)."
+      },
+      "bottom_ui_safe_area": {
+        "y_start": 1475,
+        "y_end": 1919,
+        "height_px": 445,
+        "height_ratio": 0.2318,
+        "observed_safe_margin_px_standard": [444, 515],
+        "purpose": "Reserved empty space to avoid WeChat Channels bottom overlays"
+      }
+    },
+    "layout_variants": [
+      {
+        "variant_id": "standard_3band_4to3",
+        "frequency": "9/10",
+        "window_y_range": [485, 1284],
+        "window_height_px_median": 800,
+        "window_height_ratio": 0.4167,
+        "bottom_safe_px_median": 445,
+        "members": [
+          "video_6f74ca",
+          "c_7effa2",
+          "video_4aa029",
+          "D_c93002",
+          "C_a829ac",
+          "video_511c6b",
+          "video_e7ade4",
+          "video_838f8b",
+          "video_2317fb"
+        ]
+      },
+      {
+        "variant_id": "early_widescreen_16to9",
+        "frequency": "1/10",
+        "window_y_range": [397, 1023],
+        "window_height_px": 627,
+        "window_height_ratio": 0.3266,
+        "bottom_safe_px": 610,
+        "members": ["Messiah_b21716"],
+        "notes": "Early template with note-icon collage eyebrow, 16:9 window, dynamic 1-line yellow captions + static 3-line white summary block."
+      }
+    ]
+  },
+  "batch_statistics": {
+    "duration_sec": { "min": 56.585, "median": 182.968, "mean": 187.043, "max": 356.055 },
+    "mean_volume_db": { "min": -18.3, "median": -16.2, "mean": -16.42, "max": -15.5 },
+    "max_volume_db": { "min": -0.8, "median": -0.7, "mean": -0.64, "max": 0.0 },
+    "silence_ratio": { "min": 0.0, "median": 0.002, "mean": 0.014, "max": 0.06 },
+    "tail_silence_sec": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 7.936,
+      "videos_with_tail_silence": {
+        "video_6f74ca": 1.566,
+        "video_511c6b": 1.859,
+        "Messiah_b21716": 2.953,
+        "video_4aa029": 7.936
+      },
+      "videos_with_zero_tail_silence_count": 6,
+      "head_silence_note": "video_2317fb has 0.906s silence at head (0.000-0.906s) and 0.0s at tail."
+    },
+    "pure_window_cuts_028": {
+      "cut_count": { "min": 0, "median": 16.5, "mean": 15.3, "max": 35 },
+      "cuts_per_minute": { "min": 0.0, "median": 6.42, "mean": 6.01, "max": 14.28 },
+      "dark_stage_and_dissolve_notes": {
+        "C_a829ac": "1 cut at 0.28 due to dark wood piano stage; 16 cuts (4.97/min) calibrated at 0.20.",
+        "D_c93002": "0 hard cuts even at 0.20; visually verified 13 slow cross-dissolves (14 shots, ~25.4s avg)."
+      }
+    },
+    "caption_cards": {
+      "card_count": { "min": 1, "median": 8.5, "mean": 9.1, "max": 23 },
+      "total_chars_no_punct": { "min": 38, "median": 253.0, "mean": 240.3, "max": 343 },
+      "avg_card_duration_sec": { "min": 5.87, "median": 15.48, "mean": 36.1, "max": 190.0 },
+      "reading_speed_cpm_no_punct": { "min": 12.0, "median": 105.8, "mean": 100.86, "max": 214.1 }
+    },
+    "channel_caption_description": {
+      "char_length": { "min": 99, "median": 280.5, "mean": 250.3, "max": 407 },
+      "hashtag_presence": "10/10"
+    }
+  },
+  "pacing": {
+    "narration_mode": "text_cards_only_no_voiceover",
+    "opening_hook": {
+      "start_sec": 0.0,
+      "typical_end_sec_range": [15.0, 21.0],
+      "persistent_variant": "video_6f74ca keeps central theme line for full 56.6s",
+      "overlay_exit_style": "horizontal_wipe_right_to_left_or_fade"
+    },
+    "visual_cuts": {
+      "detection_scope": "pure_center_video_window_only",
+      "reference_threshold": 0.28,
+      "median_cut_count": 16.5,
+      "median_cuts_per_minute": 6.42,
+      "observed_cuts_per_minute_range": [0.0, 14.28],
+      "transition_styles": {
+        "hard_cut_dominant": "9/10",
+        "cross_dissolve_only": "1/10 (D_c93002)"
+      }
+    },
+    "caption_cards": {
+      "median_card_count": 8.5,
+      "observed_card_count_range": [1, 23],
+      "median_interval_sec": 15.48,
+      "median_chars_total_no_punct": 253,
+      "median_reading_speed_cpm": 105.8,
+      "transition_in": "wipe_left_to_right",
+      "transition_out": "wipe_right_to_left_at_end_or_replace",
+      "typical_lines_per_card": [2, 3],
+      "observed_lines_range": [1, 5]
+    },
+    "outro": {
+      "observed_tail_silence_sec_median": 0.0,
+      "observed_tail_silence_sec_range": [0.0, 7.936],
+      "video_fade_to_black": true,
+      "faithful_note": "Creator ends most live clips directly on natural cadence/applause fade (6/10 have 0.0s silence tail); 4/10 retain 1.57-7.94s trailing silence."
+    }
+  },
+  "typography_and_layout": {
+    "eyebrow_label": {
+      "example_text": "音乐：心灵的避风港",
+      "align": "left",
+      "x_margin_px": 79,
+      "y_band_px": [209, 254],
+      "font_style": "handwritten_or_rounded_casual",
+      "font_size_px_approx": 36,
+      "color_hex": "#F6F338",
+      "observed_color_range": ["#F4F338", "#FCF93B"],
+      "persistent": true
+    },
+    "main_title_line_1": {
+      "example_text": "贝多芬《第九交响曲》",
+      "align": "center",
+      "y_band_px": [289, 352],
+      "font_style": "bold_sans_serif",
+      "font_size_px_approx": 64,
+      "color_hex": "#FFFDFF",
+      "persistent": true,
+      "single_line_title_frequency": "1/10 (video_511c6b)"
+    },
+    "main_title_line_2": {
+      "example_text": "第四乐章“欢乐颂”合唱",
+      "align": "center",
+      "y_band_px": [397, 451],
+      "font_style": "bold_sans_serif",
+      "font_size_px_approx": 56,
+      "color_hex": "#FFFDFF",
+      "persistent": true,
+      "present_frequency": "9/10"
+    },
+    "opening_hook_overlay": {
+      "example_text": "悲剧命运下的美丽与温柔",
+      "region": "center_video_window_upper",
+      "align": "center",
+      "font_style": "medium_sans_serif",
+      "color_hex": "#FFFFFF",
+      "stroke_or_shadow": "subtle_dark_shadow_no_box",
+      "visible_window_sec": [0.0, 18.0],
+      "observed_end_sec_range": [15.0, 21.0]
+    },
+    "watermark": {
+      "example_text": "@我爱肖邦 / 1970",
+      "position": "center_video_window_top_left",
+      "font_style": "calligraphic_white_with_dark_outline",
+      "persistent": true,
+      "present_frequency": "10/10"
+    },
+    "bottom_commentary_card": {
+      "align": "left",
+      "x_margin_left_px": 100,
+      "x_margin_right_px": 100,
+      "y_start_px": 1320,
+      "max_lines": 3,
+      "observed_lines_range": [1, 5],
+      "max_chars_per_line": 15,
+      "observed_max_chars_per_line": 16,
+      "hard_returns_allowed": false,
+      "text_wrapping": "auto_soft_wrap_no_hard_returns",
+      "font_name": "剪映茶山",
+      "font_resource_id": "7525742822708808970",
+      "jianying_font_size": 9.0,
+      "png_font_size_px": 56,
+      "png_font_pitch_px": 55,
+      "png_font_size_note": "Benchmark-calibrated on 1080x1920: 剪映茶山 9号 renders 15 chars at ~73% screen width, ink height 39-45px, line pitch ~55-57px; never auto-downscale by text length",
+      "font_style": "bold_organic_display_or_kai_sans",
+      "color_hex": "#F6F024",
+      "alternate_colors_observed": {
+        "ice_blue_form_theme": "#CCE3F1",
+        "ice_white_contrast": "#C8E1F4",
+        "pure_white_documentary": "#FFFFFF"
+      },
+      "keyword_highlight": false
+    }
+  },
+  "card_packaging_modes": [
+    {
+      "mode": "pure_yellow_story_or_review_cards",
+      "count": 4,
+      "members": ["video_4aa029", "video_e7ade4", "video_838f8b", "D_c93002"],
+      "description": "Single-color bright yellow commentary cards; video_838f8b adds in-window Chinese opera lyrics."
+    },
+    {
+      "mode": "dual_color_form_or_alternating_cards",
+      "count": 3,
+      "members": ["video_2317fb", "c_7effa2", "video_511c6b"],
+      "description": "Yellow paired with ice-blue/ice-white/white to encode musical form returns (B theme / A vs Coda) or alternating 2-line rhythm."
+    },
+    {
+      "mode": "single_static_card_plus_live_form_labels",
+      "count": 1,
+      "members": ["C_a829ac"],
+      "description": "1 persistent bottom card for full piece + 10 live sonata-form labels inside center window bottom."
+    },
+    {
+      "mode": "white_documentary_cards_plus_bilingual_lyrics_and_timer",
+      "count": 1,
+      "members": ["video_6f74ca"],
+      "description": "Pure white historical cards + persistent center theme line + German/Chinese sung lyrics + top-right stopwatch."
+    },
+    {
+      "mode": "early_dynamic_1line_yellow_plus_static_white_summary",
+      "count": 1,
+      "members": ["Messiah_b21716"],
+      "description": "23 rapid 1-line yellow captions (0.5-149.5s) then 82.2s pure listening climax under static 3-line white summary."
+    }
+  ],
+  "genre_presets": {
+    "symphonic_epic_and_sacred_chorus": {
+      "sample_count": 2,
+      "members": ["video_6f74ca", "Messiah_b21716"],
+      "observed_duration_sec": [56.585, 231.688],
+      "observed_cuts_per_min": [6.36, 6.47],
+      "observed_mean_db": [-16.0, -15.5],
+      "observed_tail_silence_sec": [1.566, 2.953],
+      "observed_card_modes": ["white_documentary_cards_plus_bilingual_lyrics_and_timer", "early_dynamic_1line_yellow_plus_static_white_summary"],
+      "observed_channel_total_interactions": [38550, 93369]
+    },
+    "adagio_lyrical_film_and_chamber": {
+      "sample_count": 3,
+      "members": ["c_7effa2", "video_4aa029", "D_c93002"],
+      "observed_duration_sec": [147.033, 356.055],
+      "observed_cuts_per_min_hard": [0.0, 14.28],
+      "transition_note": "Ranges from 13 slow cross-dissolves (D_c93002) and calm long takes (c_7effa2) to pre-climax rapid cuts (video_4aa029).",
+      "observed_card_count": [8, 11],
+      "observed_mean_db": [-16.4, -16.2],
+      "observed_channel_total_interactions": [12724, 18407]
+    },
+    "allegro_solo_piano_and_violin_virtuoso": {
+      "sample_count": 3,
+      "members": ["C_a829ac", "video_511c6b", "video_2317fb"],
+      "observed_duration_sec": [117.103, 230.448],
+      "observed_cuts_per_min_calibrated": [4.95, 7.69],
+      "observed_card_count": [1, 9],
+      "observed_mean_db": [-17.1, -16.1],
+      "observed_channel_total_interactions": [2079, 8313]
+    },
+    "orchestral_dance": {
+      "sample_count": 1,
+      "members": ["video_e7ade4"],
+      "observed_duration_sec": [95.276, 95.276],
+      "observed_cuts_per_min": [9.45, 9.45],
+      "observed_card_count": [7, 7],
+      "observed_mean_db": [-18.3, -18.3],
+      "observed_channel_total_interactions": [7055, 7055]
+    },
+    "opera_chorus": {
+      "sample_count": 1,
+      "members": ["video_838f8b"],
+      "observed_duration_sec": [172.724, 172.724],
+      "observed_cuts_per_min": [6.6, 6.6],
+      "observed_card_count": [11, 11],
+      "observed_mean_db": [-16.1, -16.1],
+      "observed_channel_total_interactions": [4884, 4884]
+    }
+  },
+  "visual_style": {
+    "asset_composition_standard_9_of_10": {
+      "live_concert_performance_ratio": 1.0,
+      "movie_clip_ratio": 0.0,
+      "motion_graphics_ratio": 0.0,
+      "ai_generated_ratio": 0.0
+    },
+    "early_variant_Messiah_b21716": {
+      "live_concert_performance_ratio": 0.779,
+      "church_architecture_broll_ratio": 0.188,
+      "particle_motion_graphics_ratio": 0.032,
+      "ai_generated_ratio": 0.0
+    },
+    "color_grading": {
+      "tone": "warm_dim_studio_cinema_or_concert_hall",
+      "saturation": "low_to_medium",
+      "depth_of_field": "shallow",
+      "contrast": "soft_highlights_deep_blacks"
+    }
+  },
+  "audio": {
+    "voiceover_present": false,
+    "tts_present": false,
+    "sfx_present": false,
+    "music_source": "original_live_or_orchestral_recording",
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "measured_mean_volume_db_median": -16.2,
+    "measured_mean_volume_db_range": [-18.3, -15.5],
+    "measured_max_volume_db_median": -0.7,
+    "measured_max_volume_db_range": [-0.8, 0.0],
+    "target_loudness_note": "9/10 videos cap true peak between -0.8 and -0.6 dB with mean volume clustered at -16.4 to -15.5 dB."
+  },
+  "attribution_summary": {
+    "source": "research/channel_data/视频号数据.csv",
+    "sample_count": 10,
+    "totals": {
+      "likes": 41914,
+      "comments": 2120,
+      "shares": 124715,
+      "favorites": 40677,
+      "total_interactions": 209426
+    },
+    "weighted_ratios": {
+      "share_to_like": 2.975,
+      "fav_to_like": 0.97,
+      "comment_to_like": 0.0506
+    },
+    "single_video_ratio_ranges": {
+      "share_to_like": [2.138, 4.876],
+      "fav_to_like": [0.741, 1.302],
+      "comment_to_like": [0.042, 0.13]
+    },
+    "tiers": {
+      "top_viral": ["《第九交响曲》", "《Messiah》", "《牛忙》"],
+      "stable_high_retention": ["《天鹅湖》", "《升c小调夜曲》", "《霍拉舞曲》", "《C大调钢琴奏鸣曲》", "《D大调第三管弦乐组曲》"],
+      "weak": ["《游吟诗人》", "《土耳其进行曲》"]
+    },
+    "exploratory_correlations_n10": {
+      "duration_vs_share_to_like": -0.607,
+      "cuts_per_min_vs_share_to_like": 0.646,
+      "card_count_vs_fav_to_like": -0.83,
+      "card_chars_vs_fav_to_like": -0.732,
+      "mean_db_vs_log_total": 0.552,
+      "caveat": "Small sample (N=10), same creator, missing views/completion/publish_date/comments."
+    }
+  }
+}
