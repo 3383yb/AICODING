@@ -94,6 +94,7 @@ C:\Users\KK\miniforge3\python.exe scripts/preprocess.py --input-dir research/ref
    - `fonts`（可选，默认 `title`/`hook` 为 `C:\Windows\Fonts\msyh.ttc`，`card` 为 `C:\Windows\Fonts\SIMLI.TTF`）。
    - `director_notes`：简要写明体裁判断、选段乐句理由、节奏策略与构图建议。
 4. **交付审稿**：向用户展示分镜单摘要（掐段时长、标题/钩子、全部卡片文案与时间排期），**请用户确认后再交由 `video-producer` 执行渲染**。
+   - **指定文件夹约定**：若用户在提示词中给出素材/交付文件夹的绝对路径（每次可能不同），分镜单里 `input_video` 直接写该文件夹素材的绝对路径（`D:/.../<file>.mp4`），并在 job 顶层加 `"deliver_copy_dir": "D:/..."`（该文件夹绝对路径）。渲染结束后成片会自动回存一份到该目录，无需再手动复制。
 
 ---
 

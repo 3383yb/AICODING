@@ -90,6 +90,7 @@ C:\Users\KK\miniforge3\python.exe scripts/qc_video.py --job jobs/<piece>.json --
 5. **关键帧视觉质检（必须用 `read_file` 查看）**：打开 `production/work/<job_name>_verify/qc_contact_sheet.jpg`（必要时单查 `01_hook_in.jpg`、`04_card_longest.jpg`、`07_outro_fade.jpg`），确认角标与水印字体和历史素材一致、标题清爽居中、底卡清晰不越界、钩子退场自然、片尾视频与水印同步淡出，以及原片台标/外语字幕的局部模糊蒙版干净无漏出。
 
 ### 阶段 4：交付与闭环
+- **成片自动回存到用户指定文件夹（默认行为，长期有效）**：每次渲染完成后，`render_video.py` 自动把成片复制一份到**提示词中指定的文件夹绝对路径**（用户每次都新建不同文件夹）。解析优先级：① job 显式字段 `deliver_copy_dir`（绝对路径）；② 否则若 `input_video` 是项目外的绝对路径（该文件夹里的素材），取其所在目录。素材在 `production/raw_footage/` 的常规项目内情况不复制。日志出现 `[deliver] Copied to <path>` 即成功；交付清单须列出该副本路径与文件名（`<job_name>_1080x1920.mp4`），必要时用 `ffprobe` / MD5 校验与母版一致。
 - 若检出工程瑕疵（如 `FAIL` 项、主体偏框、某卡折行成 4 行或孤字、缺字、尾音截断），调整参数重跑并复检，直至全部通过。
 - 质检通过后，输出简洁交付清单：
   - 成片路径、大小、时长、响度（均值/峰值）

@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -75,6 +76,33 @@ def validate_inputs(norm_job: dict[str, Any], spec_path: Path) -> list[str]:
         if fp and not Path(fp).is_file():
             errors.append(f"Missing font '{k}': {fp}")
     return errors
+
+
+def resolve_deliver_copy_dir(raw_job: dict[str, Any]) -> Path | None:
+    """成片交付副本目录（默认行为）。
+
+    1) job 显式字段 `deliver_copy_dir`（绝对路径优先）；
+    2) 否则若 `input_video` 是项目外的绝对路径（即用户本次指定的素材文件夹），取其所在目录。
+    返回 None 表示不复制（素材在项目内 production/raw_footage 的常规情况）。
+    """
+    project_root = SCRIPT_DIR.parent.resolve()
+    explicit = raw_job.get("deliver_copy_dir")
+    if explicit:
+        p = Path(str(explicit))
+        if not p.is_absolute():
+            p = (project_root / p).resolve()
+        return p
+    src = raw_job.get("input_video") or ""
+    if not src:
+        return None
+    src_path = Path(str(src))
+    if not src_path.is_absolute():
+        return None
+    try:
+        src_path.resolve().relative_to(project_root)
+        return None
+    except ValueError:
+        return src_path.parent
 
 
 def render_job(
@@ -541,6 +569,17 @@ def render_job(
 
     size_mb = output_video.stat().st_size / (1024 * 1024)
     print(f"[done] Rendered {output_video} ({size_mb:.2f} MB)")
+
+    deliver_dir = resolve_deliver_copy_dir(raw_job)
+    if deliver_dir is not None:
+        try:
+            deliver_dir.mkdir(parents=True, exist_ok=True)
+            dest = deliver_dir / output_video.name
+            if dest.resolve() != output_video.resolve():
+                shutil.copy2(output_video, dest)
+                print(f"[deliver] Copied to {dest}")
+        except OSError as exc:
+            print(f"[warn] Deliver copy failed ({deliver_dir}): {exc}")
 
     if export_jianying:
         from export_jianying_draft import export_draft
