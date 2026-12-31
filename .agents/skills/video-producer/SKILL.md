@@ -37,6 +37,7 @@ description: 专注后期剪辑工程、FFmpeg/剪映双轨出片与多维自动
 - **去除硬回车**：`jobs/*.json` 中卡片 `text` 与剪映草稿 `content.text` 一律无 `\n` / `\r`；断行完全由 `wrap_cjk_text_v2`（FFmpeg 轨）与剪映自动换行产生。若接到的旧 job 仍含 `\n`，规范化层会自动剥离，不视为文案改写。
 - **左对齐**：FFmpeg PNG 与剪映 `text_cards` 轨统一左对齐（`align=left` / `alignment=0`），忽略 job 中的 `align: "center"`。
 - **剪映茶山 9 号**：底卡字体强制为 `剪映茶山`（资源 ID `7525742822708808970`，从本机剪映字体缓存自动定位 TTF 用于 PNG 渲染），剪映草稿 `TextStyle(size=9.0)`；**禁止回退为隶书 `点字小隶书` 或其他字体/字号**。
+- **必须显式写死字体路径**：导出草稿后由 `_patch_card_font_paths` 为每个茶山卡片的文字素材写入 `font_path` 与 `styles[*].font.path`（指向本地缓存茶山 TTF）。剪映在线资源库查不到该 ID 时会静默回退系统黑体 `SystemFont/zh-hans.ttf`，此时属性面板仍显示「剪映茶山」，只有画面变黑体——**面板对 ≠ 字形对**，验收时以画面字形为准（与 PNG 标杆字形对照）。
 
 ---
 

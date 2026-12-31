@@ -443,7 +443,7 @@
             },
             {
                 "id": "6dcb48ef7049471b870d4697308c8e97",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 38], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"1787年夏，莫扎特写下《弦乐小夜曲》，第三乐章正是家喻户晓的《小步舞曲》。\"}",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 38], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"1787年夏，莫扎特写下《弦乐小夜曲》，第三乐章正是家喻户晓的《小步舞曲》。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -453,11 +453,13 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
                 "id": "30976d11d944464aa52977de8c1dc857",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 38], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"小步舞曲源自宫廷礼舞，三拍子本该端庄克制，莫扎特却用附点节奏赋予它明快弹性。\"}",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 38], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"小步舞曲源自宫廷礼舞，三拍子本该端庄克制，莫扎特却用附点节奏赋予它明快弹性。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -467,11 +469,13 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
                 "id": "55d513bd81f94f87b73dfb7864f27d88",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 37], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"听前后乐句的强弱对照：齐奏时神采飞扬，弱奏时如微微欠身致意，分寸恰到好处。\"}",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 37], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"听前后乐句的强弱对照：齐奏时神采飞扬，弱奏时如微微欠身致意，分寸恰到好处。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -481,11 +485,13 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
                 "id": "caf6356d4a9d4460902b015eab086c02",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.8, 0.8902, 0.9451]}}}, \"range\": [0, 39], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"乐曲转入D大调三声中部，第一小提琴唱出连绵柔美的旋律，色彩瞬间由明亮转为温润。\"}",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.8, 0.8902, 0.9451]}}}, \"range\": [0, 39], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"乐曲转入D大调三声中部，第一小提琴唱出连绵柔美的旋律，色彩瞬间由明亮转为温润。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -495,11 +501,13 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
                 "id": "190c02e1b16d4a808ad9224c95b9a737",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.8, 0.8902, 0.9451]}}}, \"range\": [0, 38], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"中低音弦乐在下方轻柔托住拍点，毫无炫技喧哗，宛如维也纳夏夜庭院里拂过的微风。\"}",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.8, 0.8902, 0.9451]}}}, \"range\": [0, 38], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"中低音弦乐在下方轻柔托住拍点，毫无炫技喧哗，宛如维也纳夏夜庭院里拂过的微风。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -509,11 +517,13 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
                 "id": "fbea9251991d464ebf05d196ffed944d",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.8, 0.8902, 0.9451]}}}, \"range\": [0, 37], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"这段舒缓主题反复回旋，像舞步间隙的一次深呼吸，让浮躁的心绪随弓弦慢慢安宁。\"}",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.8, 0.8902, 0.9451]}}}, \"range\": [0, 37], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"这段舒缓主题反复回旋，像舞步间隙的一次深呼吸，让浮躁的心绪随弓弦慢慢安宁。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -523,11 +533,13 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
                 "id": "68e719da63c14abdb55c2ebc6b33fe2f",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 37], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"短暂停顿后，G大调小步舞曲再度归来，工整的三部对称结构让听觉瞬间豁然开朗。\"}",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 37], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"短暂停顿后，G大调小步舞曲再度归来，工整的三部对称结构让听觉瞬间豁然开朗。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -537,11 +549,13 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
                 "id": "ac63a85059df4d66b221de6328e5bbaa",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 38], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"生活虽有波折，莫扎特却把最清澈的秩序留给音乐，这正是古典之美历久弥新的力量。\"}",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 38], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"生活虽有波折，莫扎特却把最清澈的秩序留给音乐，这正是古典之美历久弥新的力量。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -551,7 +565,9 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             }
         ],
         "time_marks": [],

@@ -54,6 +54,7 @@ from video_common import (
     normalize_job_v2,
     probe_media,
     resolve_card_font,
+    resolve_chashan_font_path,
     resolve_project_path,
     window_to_source_blur_region,
 )
@@ -73,6 +74,50 @@ def _prepare_draft_dir_in_place(draft_dir: Path, canvas_w: int, canvas_h: int, f
     script = draft.ScriptFile(canvas_w, canvas_h, fps, maintrack_adsorb=False)
     script.save_path = str(draft_dir / "draft_content.json")
     return script
+
+
+def _patch_card_font_paths(draft_json_path: Path) -> int:
+    """Pin card text materials to the local 剪映茶山 TTF so Jianying actually renders it.
+
+    Jianying resolves fonts by resource id; when the online resource cannot be fetched it
+    silently falls back to SystemFont/zh-hans.ttf (plain sans) even though the UI still
+    shows the proper font name. Writing an explicit `font_path` (and the per-style font
+    path) to the cached TTF keeps the editable draft glyph-faithful.
+    """
+    font_file = resolve_chashan_font_path()
+    if not font_file:
+        print("[warn] 剪映茶山 TTF not found; card font_path left unset (Jianying may fall back to system font).")
+        return 0
+    if not draft_json_path.is_file():
+        return 0
+    font_posix = str(Path(font_file)).replace("\\", "/")
+    raw = draft_json_path.read_bytes().decode("utf-8")
+    data = json.loads(raw)
+    patched = 0
+    for mat in data.get("materials", {}).get("texts", []):
+        try:
+            content = json.loads(mat.get("content", "{}"))
+        except Exception:
+            continue
+        hit = False
+        for st in content.get("styles", []):
+            f = st.get("font")
+            if isinstance(f, dict) and str(f.get("id")) == str(CARD_FONT_RESOURCE_ID):
+                f["path"] = font_posix
+                hit = True
+        if hit:
+            mat["content"] = json.dumps(content, ensure_ascii=False)
+            mat["font_path"] = font_posix
+            mat["font_name"] = CARD_FONT_NAME
+            patched += 1
+    if patched:
+        # Keep the pretty-printed layout and line endings pyJianYingDraft wrote (readable diffs)
+        pretty = "\n" in raw.strip()
+        dump = json.dumps(data, ensure_ascii=False, indent=4) if pretty else json.dumps(data, ensure_ascii=False)
+        if "\r\n" in raw:
+            dump = dump.replace("\n", "\r\n")
+        draft_json_path.write_bytes(dump.encode("utf-8"))
+    return patched
 
 
 def px_to_jy_y(center_y: float, canvas_h: int = 1920) -> float:
@@ -530,6 +575,11 @@ def export_draft(
 
     # Save draft inside project archive
     script.save()
+
+    # Pin card fonts to the local 剪映茶山 TTF (cannot rely on online resource lookup)
+    n_patched = _patch_card_font_paths(draft_dir / "draft_content.json")
+    if n_patched:
+        print(f"[font] Patched card font_path -> 剪映茶山 TTF on {n_patched} text materials")
 
     # Patch draft_meta_info.json draft_name cleanly
     meta_path = draft_dir / "draft_meta_info.json"

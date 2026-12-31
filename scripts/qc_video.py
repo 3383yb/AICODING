@@ -212,6 +212,35 @@ def check_jianying_draft(
         if not style_errors else "; ".join(style_errors[:6]),
     )
 
+    # Explicit font path: without it Jianying falls back to SystemFont/zh-hans.ttf (plain
+    # sans) while the attribute panel still shows 剪映茶山 — the glyphs silently go wrong.
+    chashan_ttf = resolve_chashan_font_path()
+    font_path_errors: list[str] = []
+    if card_track:
+        mat_ids = {seg.get("material_id") for seg in card_track.get("segments", [])}
+        for m in mats.get("texts", []):
+            if m.get("id") not in mat_ids:
+                continue
+            try:
+                content = json.loads(m.get("content", "{}"))
+            except Exception:
+                continue
+            fpath = ((content.get("styles") or [{}])[0].get("font") or {}).get("path", "")
+            mat_fp = m.get("font_path", "") or fpath
+            if not mat_fp or not Path(mat_fp).is_file():
+                font_path_errors.append(f"missing font_path for material {m.get('id')}")
+            elif chashan_ttf and Path(mat_fp).resolve() != Path(chashan_ttf).resolve():
+                font_path_errors.append(f"font_path {mat_fp} != {chashan_ttf}")
+    else:
+        font_path_errors.append("text_cards track missing")
+    add_check(
+        checks,
+        "jianying_card_font_path",
+        "PASS" if not font_path_errors else "FAIL",
+        "card font_path pinned to local 剪映茶山 TTF"
+        if not font_path_errors else "; ".join(font_path_errors[:4]),
+    )
+
 
 def run_qc(
     job_path: Path,

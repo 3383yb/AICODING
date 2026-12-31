@@ -629,7 +629,7 @@
             },
             {
                 "id": "3e7461899a434ceb9182326bb9fbe973",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 30], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"主题呈示：德彪西《前奏曲》第一册第八首《亚麻色头发的少女》。\"}",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 30], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"主题呈示：德彪西《前奏曲》第一册第八首《亚麻色头发的少女》。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -639,11 +639,13 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
                 "id": "30e17a37c02045639eeb7ecd012cd875",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 28], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"降D大调五声音阶旋律缓缓展开，像一句轻声念出的古老歌谣。\"}",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 28], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"降D大调五声音阶旋律缓缓展开，像一句轻声念出的古老歌谣。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -653,11 +655,13 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
                 "id": "3c7e390f10f2473e86e80ff5cac80ce8",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 25], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"左手柔和和弦托住拍子，右手只管歌唱，声部互不争夺。\"}",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 25], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"左手柔和和弦托住拍子，右手只管歌唱，声部互不争夺。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -667,11 +671,13 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
                 "id": "5764f4697afa4f5a8348947d134334d1",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 23], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"展开中段：力度始终克制，靠明暗与呼吸层层推进。\"}",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 23], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"展开中段：力度始终克制，靠明暗与呼吸层层推进。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -681,11 +687,13 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
                 "id": "6ca3a8899fb14e7c9292afb91f7f2ee2",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 26], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"和声不急于解决，色彩在半音之间游移，温柔里藏着层次。\"}",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 26], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"和声不急于解决，色彩在半音之间游移，温柔里藏着层次。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -695,11 +703,13 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
                 "id": "a6a347c1f2854373880fc446491beea2",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 30], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"踏板把泛音连成淡金色的光，指尖仍要清晰，含糊一分便失了干净。\"}",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 30], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"踏板把泛音连成淡金色的光，指尖仍要清晰，含糊一分便失了干净。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -709,11 +719,13 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
                 "id": "9dcfbef46c2e4a3ba6a04c9a7b949169",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 26], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"Coda：勒孔特·德·利尔的诗化作音色，不描摹情节。\"}",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 26], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"Coda：勒孔特·德·利尔的诗化作音色，不描摹情节。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -723,11 +735,13 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
                 "id": "5d58035a0b0e49b88f1fbf03317c82a1",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 30], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"尾声渐弱到几乎听不见，像她转身走远；曲名留在最后，交给想象。\"}",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 30], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"尾声渐弱到几乎听不见，像她转身走远；曲名留在最后，交给想象。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -737,7 +751,9 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
                 "id": "0892e6bf05fc4e99abfeaea596f83ee7",

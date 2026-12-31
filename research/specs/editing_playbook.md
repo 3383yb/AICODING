@@ -19,6 +19,7 @@
 | 硬回车 | **去除文本中的硬回车**：`jobs/*.json` 卡片写为连续字符串，禁止 `\n`；换行完全由排版引擎自动产生 | `strip_hard_returns` / `qc_video.py: card_no_hard_returns`、`jianying_card_style` |
 | 对齐方式 | **左对齐**（FFmpeg PNG 与剪映草稿统一 `align=left` / `alignment=0`） | `build_card_png` / `TextStyle(align=0)` / `qc_video.py: card_align_left` |
 | 字体 | **剪映茶山**（资源 ID `7525742822708808970`，本地 TTF 从剪映字体缓存自动定位） | `resolve_chashan_font_path` / `EffectMeta("剪映茶山")` |
+| 剪映字体路径（关键） | 导出草稿后**必须**把卡片文字素材的 `font_path` 与 `styles[*].font.path` 显式写成茶山 TTF 绝对路径；否则剪映在线查不到该资源 ID 时会静默回退 `SystemFont/zh-hans.ttf`（面板仍显示「剪映茶山」，画面却是黑体） | `export_jianying_draft.py: _patch_card_font_paths` |
 | 字号 | **剪映 9 号**（`TextStyle(size=9.0)`；FFmpeg PNG **固定 56px / 行距 55px**，由标杆视频像素标定，15 字约占 73% 屏宽，与手工 9 号视觉一致，不随文案长度缩字号） | `CARD_FONT_SIZE_JY` / `CARD_FONT_SIZE_PX` / `CARD_FONT_PITCH_PX` / `qc_video.py: card_font_size_px` |
 | 乐评阐述结构 | 自撰模式按**主题呈示 → 展开中段 → Coda** 三段式组织卡片递进，在对应卡片显式点明段落身份；每段均须有具体音乐学观察＋听觉翻译。**用户供稿模式下供稿优先**，不套三段式自撰框架 | `jobs/*.json` 编导约束 / `music-style-analyst` 模式 B |
 | 用户供稿与时间节点对齐（v5） | 供稿格式 `（题）X，（副题）Y，（文）Z`：标题按 `》` 后首个逗号拆两行（句内逗号不拆），钩子取副题，正文按 `。` 切块、按 `：` 识别节点标签并**保留前缀**作为卡片原文与段落起点。AI 只做声学/MIDI 逐小节对时，**一字不改**；先出「文本 ↔ 时间码」对照表审稿，确认后写分镜单。避头/孤字告警只报不改；画面默认**不显示** `in_window_labels` | `music-style-analyst` 模式 C / `video-producer` 严格边界 / `jobs/schubert_moment_musical_3.json` |

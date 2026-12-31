@@ -88,7 +88,7 @@
         "masks": [],
         "material_animations": [
             {
-                "id": "bf1cf3dc85d34b059c93167c36bb43fc",
+                "id": "634d978e196b497b802073141e3e4e95",
                 "type": "sticker_animation",
                 "multi_language_current": "none",
                 "animations": [
@@ -107,7 +107,7 @@
                 ]
             },
             {
-                "id": "7ef3185236484a4b9c1485796138eb37",
+                "id": "c05df8bd1053411ab4f83a18b0fdc3bf",
                 "type": "sticker_animation",
                 "multi_language_current": "none",
                 "animations": [
@@ -138,7 +138,7 @@
                 ]
             },
             {
-                "id": "bed5fb768e0c4baf900fbf214ae6502a",
+                "id": "58df4ed8ca7948d99a70f55d47a84add",
                 "type": "sticker_animation",
                 "multi_language_current": "none",
                 "animations": [
@@ -169,7 +169,7 @@
                 ]
             },
             {
-                "id": "75aff5687dd64d48a41be6c2d4e9921f",
+                "id": "2a9883a4eab745adbf471247560fa32e",
                 "type": "sticker_animation",
                 "multi_language_current": "none",
                 "animations": [
@@ -200,7 +200,7 @@
                 ]
             },
             {
-                "id": "7771a776c2b544bb840a57764801b8ee",
+                "id": "a400e21efce1435a8b4a992995f81df2",
                 "type": "sticker_animation",
                 "multi_language_current": "none",
                 "animations": [
@@ -231,7 +231,7 @@
                 ]
             },
             {
-                "id": "2dbd60534b544b72aacc80a3beaf53da",
+                "id": "4617c626657e44c380b1c61b63a2c973",
                 "type": "sticker_animation",
                 "multi_language_current": "none",
                 "animations": [
@@ -262,7 +262,7 @@
                 ]
             },
             {
-                "id": "52b1503c8d14460287e3ee0c3ac14f9d",
+                "id": "598c66585af6423a8970b5fbf7a3db4d",
                 "type": "sticker_animation",
                 "multi_language_current": "none",
                 "animations": [
@@ -293,7 +293,7 @@
                 ]
             },
             {
-                "id": "01913972a2af4ba3b2845dd82ef3c2ab",
+                "id": "df3ec5c03eed475fb07fb3d6ba679993",
                 "type": "sticker_animation",
                 "multi_language_current": "none",
                 "animations": [
@@ -324,7 +324,7 @@
                 ]
             },
             {
-                "id": "36c12bfb3c1643029161e3a52c12795a",
+                "id": "3b45fbaedbb547ea9a2a49ac7abb5d89",
                 "type": "sticker_animation",
                 "multi_language_current": "none",
                 "animations": [
@@ -368,28 +368,28 @@
         "speeds": [
             {
                 "curve_speed": null,
-                "id": "16aa9d337b1c438e85782a8244d581dc",
+                "id": "078fe6c61f224ff6bb2777acdd6e28d8",
                 "mode": 0,
                 "speed": 1.0,
                 "type": "speed"
             },
             {
                 "curve_speed": null,
-                "id": "1a43e46ddf104dc2ab5367e181401396",
+                "id": "95716b3de77947248e5201566ddca6cf",
                 "mode": 0,
                 "speed": 1.0,
                 "type": "speed"
             },
             {
                 "curve_speed": null,
-                "id": "036888baf0ba4388bb7dc1b20b292ab8",
+                "id": "67a8bb2c4e05472981c04eb37edfb8c0",
                 "mode": 0,
                 "speed": 1.0,
                 "type": "speed"
             },
             {
                 "curve_speed": null,
-                "id": "5fb5396bba5e4b6cbbf253f0eb120865",
+                "id": "12223959e71643f693bac06f417bcf5b",
                 "mode": 0,
                 "speed": 1.0,
                 "type": "speed"
@@ -400,7 +400,7 @@
         "text_templates": [],
         "texts": [
             {
-                "id": "bb0ba47b7b194e28a46180f8fe8c1980",
+                "id": "12dbbf78a93c4e81af2838961ee33c87",
                 "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [1.0, 0.9922, 1.0]}}}, \"range\": [0, 7], \"size\": 9.2, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7043775037559542279\", \"path\": \"D:\"}}], \"text\": \"f 小调钢琴曲\"}",
                 "typesetting": 0,
                 "alignment": 1,
@@ -414,7 +414,7 @@
                 "global_alpha": 1.0
             },
             {
-                "id": "40b902b6d35245078393b4faeaeee0fe",
+                "id": "b59612a9cf4e4e27a37767f65fcf5b0c",
                 "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [1.0, 0.9922, 1.0]}}}, \"range\": [0, 11], \"size\": 7.8, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7043775037559542279\", \"path\": \"D:\"}}], \"text\": \"钢琴独奏 · 乐评导听\"}",
                 "typesetting": 0,
                 "alignment": 1,
@@ -428,7 +428,7 @@
                 "global_alpha": 1.0
             },
             {
-                "id": "6b7a8e068e17482a8d78ba09738ffa5b",
+                "id": "51bb7ed11c0c43fd9e902caf200d4562",
                 "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [1.0, 1.0, 1.0]}}}, \"range\": [0, 20], \"size\": 8.6, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7043775037559542279\", \"path\": \"D:\"}, \"shadows\": [{\"diffuse\": 0.03, \"alpha\": 0.82, \"distance\": 4.0, \"content\": {\"solid\": {\"color\": [0.0, 0.0, 0.0]}}, \"angle\": -45.0}]}], \"text\": \"一个动机如何铺陈、转调，收束为一整段乐思\"}",
                 "typesetting": 0,
                 "alignment": 1,
@@ -442,8 +442,8 @@
                 "global_alpha": 1.0
             },
             {
-                "id": "e7c1c0a272ba4610aac2ae289434d7c3",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 27], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"主题呈示：f小调以主和弦定调，短促动机在上方声部起句。\"}",
+                "id": "9ce6942263c24a869c719d17e7675248",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 27], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"主题呈示：f小调以主和弦定调，短促动机在上方声部起句。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -453,11 +453,13 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
-                "id": "d5e1599c4724469e8ecfc86206a26949",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 29], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"主题乐句以问答结构对称地铺陈，半音化经过音不断修饰骨干音。\"}",
+                "id": "74ad63162e1544e085c53ad14e62675b",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 29], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"主题乐句以问答结构对称地铺陈，半音化经过音不断修饰骨干音。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -467,11 +469,13 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
-                "id": "727b147fba434e2995f04ec601c53356",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 25], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"降A大调作为关系大调正式引入，主题移调后色彩转明。\"}",
+                "id": "353a9538f34a4a0d807fed5eced2cafd",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 25], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"降A大调作为关系大调正式引入，主题移调后色彩转明。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -481,11 +485,13 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
-                "id": "5e2de0901f0c4b3982fcc2f5b8c8a03a",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 27], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"展开中段：主题动机被拆分模进，乐句逐层扩展并趋于昂扬。\"}",
+                "id": "3c339a5492c14ac2bf884f957e866ac3",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 27], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"展开中段：主题动机被拆分模进，乐句逐层扩展并趋于昂扬。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -495,11 +501,13 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
-                "id": "4b00d8187c3e431f8ce6865d960bd089",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 29], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"两次强奏形成两处鲜明结构高点，强奏之间留有呼吸与张力缓冲。\"}",
+                "id": "36bfa799e75b4353909b89b089d884fc",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 29], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"两次强奏形成两处鲜明结构高点，强奏之间留有呼吸与张力缓冲。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -509,11 +517,13 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
-                "id": "24901b17f4aa4f38b600395b7840467c",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 29], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"半音化和声持续延宕主和弦回归，终止迟迟不落，张力维持悬置。\"}",
+                "id": "01a2a8925a364395aed395ee3aca8a5c",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 29], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"半音化和声持续延宕主和弦回归，终止迟迟不落，张力维持悬置。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -523,11 +533,13 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
-                "id": "9b80bb325eae4191aa7c569a481b4a1c",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 27], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"Coda：主题动机仅留短碎片，呈示材料在尾声中被收束。\"}",
+                "id": "3f95fbdaf43248ddb3676aecfbc8bb0b",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 27], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"Coda：主题动机仅留短碎片，呈示材料在尾声中被收束。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -537,11 +549,13 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             },
             {
-                "id": "8c576f45c141405b80204940c70bc054",
-                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 29], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"D:\"}}], \"text\": \"f小调主和弦在极轻处缓缓落下，调性归位，余韵仍留未竟之感。\"}",
+                "id": "5611bdde1d034075a56a940d4a4d18e3",
+                "content": "{\"styles\": [{\"fill\": {\"alpha\": 1.0, \"content\": {\"render_type\": \"solid\", \"solid\": {\"alpha\": 1.0, \"color\": [0.9647, 0.9412, 0.1412]}}}, \"range\": [0, 29], \"size\": 9.0, \"bold\": false, \"italic\": false, \"underline\": false, \"strokes\": [], \"font\": {\"id\": \"7525742822708808970\", \"path\": \"C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf\"}}], \"text\": \"f小调主和弦在极轻处缓缓落下，调性归位，余韵仍留未竟之感。\"}",
                 "typesetting": 0,
                 "alignment": 0,
                 "letter_spacing": 0.0,
@@ -551,7 +565,9 @@
                 "force_apply_line_max_width": false,
                 "check_flag": 7,
                 "type": "subtitle",
-                "global_alpha": 1.0
+                "global_alpha": 1.0,
+                "font_path": "C:/Users/admin/AppData/Local/JianyingPro/User Data/Cache/effect/7525742822708808970/5fb1651319ffd7795f8dd7fb316d7158/font.ttf",
+                "font_name": "剪映茶山"
             }
         ],
         "time_marks": [],
@@ -578,9 +594,9 @@
                 "crop_scale": 1.0,
                 "duration": 113848000,
                 "height": 1080,
-                "id": "f9cb6e22b5d342cd86c2e5fe326bdee5",
+                "id": "c89fdcb462d8444080b564b99bc7a823",
                 "local_material_id": "",
-                "material_id": "f9cb6e22b5d342cd86c2e5fe326bdee5",
+                "material_id": "c89fdcb462d8444080b564b99bc7a823",
                 "material_name": "12月30日(1).mp4",
                 "media_path": "",
                 "path": "D:\\workbuddy\\music\\production\\raw_footage\\12月30日(1).mp4",
@@ -606,9 +622,9 @@
                 "crop_scale": 1.0,
                 "duration": 10800000000,
                 "height": 1920,
-                "id": "763d4b89f2d7411fb1960a9bf35e11d5",
+                "id": "dd826ca26f39415f9ab559475f52e8f2",
                 "local_material_id": "",
-                "material_id": "763d4b89f2d7411fb1960a9bf35e11d5",
+                "material_id": "dd826ca26f39415f9ab559475f52e8f2",
                 "material_name": "top_bottom_matte.png",
                 "media_path": "",
                 "path": "D:\\workbuddy\\music\\production\\jianying_drafts\\f_minor_piano\\assets\\top_bottom_matte.png",
@@ -634,9 +650,9 @@
                 "crop_scale": 1.0,
                 "duration": 10800000000,
                 "height": 1920,
-                "id": "f4670c449bee45f89c2963933c83e9e0",
+                "id": "343a47b14e3e4c06a628e497515cc125",
                 "local_material_id": "",
-                "material_id": "f4670c449bee45f89c2963933c83e9e0",
+                "material_id": "343a47b14e3e4c06a628e497515cc125",
                 "material_name": "eyebrow_layer.png",
                 "media_path": "",
                 "path": "D:\\workbuddy\\music\\production\\jianying_drafts\\f_minor_piano\\assets\\eyebrow_layer.png",
@@ -662,9 +678,9 @@
                 "crop_scale": 1.0,
                 "duration": 10800000000,
                 "height": 1920,
-                "id": "33f239c1d85f4dcea00cc7c24cf3c46d",
+                "id": "e3c41eac7a054e6b94dedec02de35105",
                 "local_material_id": "",
-                "material_id": "33f239c1d85f4dcea00cc7c24cf3c46d",
+                "material_id": "e3c41eac7a054e6b94dedec02de35105",
                 "material_name": "watermark_layer.png",
                 "media_path": "",
                 "path": "D:\\workbuddy\\music\\production\\jianying_drafts\\f_minor_piano\\assets\\watermark_layer.png",
@@ -688,7 +704,7 @@
         {
             "attribute": 0,
             "flag": 0,
-            "id": "62a24a23dc9240ad9454470a52ad5fbd",
+            "id": "c23621488ad744948cafbcfa1ae1ed0b",
             "is_default_name": false,
             "name": "video_main",
             "segments": [
@@ -705,15 +721,15 @@
                     "track_attribute": 0,
                     "track_render_index": 0,
                     "visible": true,
-                    "id": "0a5413a908cf469a90d4730b85469587",
-                    "material_id": "f9cb6e22b5d342cd86c2e5fe326bdee5",
+                    "id": "2db503546e8e407d84cb5c54828d0213",
+                    "material_id": "c89fdcb462d8444080b564b99bc7a823",
                     "target_timerange": {
                         "start": 0,
                         "duration": 111990000
                     },
                     "common_keyframes": [
                         {
-                            "id": "5e7dddd0083749db86c2f71d95e97e49",
+                            "id": "c20fbb563dd341518ab9a06ff275a5ac",
                             "keyframe_list": [
                                 {
                                     "curveType": "Line",
@@ -726,7 +742,7 @@
                                         "x": 0.0,
                                         "y": 0.0
                                     },
-                                    "id": "5a5b394e0d584fd9825e1fcbbf3e347e",
+                                    "id": "e967d9559a1a45cdb7e864b061ed4e0e",
                                     "time_offset": 110390000,
                                     "values": [
                                         1.0
@@ -743,7 +759,7 @@
                                         "x": 0.0,
                                         "y": 0.0
                                     },
-                                    "id": "409779572c194cc799d1e2666fc4c919",
+                                    "id": "bf7b1f4fc8fb4aeab502566defa86a5e",
                                     "time_offset": 111990000,
                                     "values": [
                                         0.0
@@ -762,7 +778,7 @@
                     "speed": 1.0,
                     "volume": 1.0,
                     "extra_material_refs": [
-                        "16aa9d337b1c438e85782a8244d581dc"
+                        "078fe6c61f224ff6bb2777acdd6e28d8"
                     ],
                     "is_tone_modify": false,
                     "clip": {
@@ -798,7 +814,7 @@
         {
             "attribute": 0,
             "flag": 0,
-            "id": "dda364c8cfae410c84c7555dc583aea2",
+            "id": "dabf1d8ddb3348c0b9b871561af4eb96",
             "is_default_name": false,
             "name": "video_matte",
             "segments": [
@@ -815,8 +831,8 @@
                     "track_attribute": 0,
                     "track_render_index": 0,
                     "visible": true,
-                    "id": "ad8c2f28a8cb4debb88da15e17f9fcbe",
-                    "material_id": "763d4b89f2d7411fb1960a9bf35e11d5",
+                    "id": "c23901794c174136b9335375f315f497",
+                    "material_id": "dd826ca26f39415f9ab559475f52e8f2",
                     "target_timerange": {
                         "start": 0,
                         "duration": 111990000
@@ -830,7 +846,7 @@
                     "speed": 1.0,
                     "volume": 1.0,
                     "extra_material_refs": [
-                        "1a43e46ddf104dc2ab5367e181401396"
+                        "95716b3de77947248e5201566ddca6cf"
                     ],
                     "is_tone_modify": false,
                     "clip": {
@@ -866,7 +882,7 @@
         {
             "attribute": 0,
             "flag": 0,
-            "id": "22225cb3d67246818020d94ee39b9bff",
+            "id": "a742995474744a9a88bb149ae43c193e",
             "is_default_name": false,
             "name": "brand_eyebrow",
             "segments": [
@@ -883,8 +899,8 @@
                     "track_attribute": 0,
                     "track_render_index": 0,
                     "visible": true,
-                    "id": "c58e0818a64a4c98a5b40ea5f38898e6",
-                    "material_id": "f4670c449bee45f89c2963933c83e9e0",
+                    "id": "f09f53ce04334b36aad3eaac52e70451",
+                    "material_id": "343a47b14e3e4c06a628e497515cc125",
                     "target_timerange": {
                         "start": 0,
                         "duration": 111990000
@@ -898,7 +914,7 @@
                     "speed": 1.0,
                     "volume": 1.0,
                     "extra_material_refs": [
-                        "036888baf0ba4388bb7dc1b20b292ab8"
+                        "67a8bb2c4e05472981c04eb37edfb8c0"
                     ],
                     "is_tone_modify": false,
                     "clip": {
@@ -934,7 +950,7 @@
         {
             "attribute": 0,
             "flag": 0,
-            "id": "cbff007d49014b45b770dfbd157e0198",
+            "id": "cfdda41bc7394fabb62d431e96f5d321",
             "is_default_name": false,
             "name": "brand_watermark",
             "segments": [
@@ -951,15 +967,15 @@
                     "track_attribute": 0,
                     "track_render_index": 0,
                     "visible": true,
-                    "id": "03915a778ac24ea0ba40c0c507e43bc2",
-                    "material_id": "33f239c1d85f4dcea00cc7c24cf3c46d",
+                    "id": "2a6b1f4d90b94ab692b01c8d83e4182e",
+                    "material_id": "e3c41eac7a054e6b94dedec02de35105",
                     "target_timerange": {
                         "start": 0,
                         "duration": 111990000
                     },
                     "common_keyframes": [
                         {
-                            "id": "dd46826b721b473e981e971b724bfb41",
+                            "id": "d4b8a0f49a7946698384d1e0c77cf792",
                             "keyframe_list": [
                                 {
                                     "curveType": "Line",
@@ -972,7 +988,7 @@
                                         "x": 0.0,
                                         "y": 0.0
                                     },
-                                    "id": "d43479522ee74c04b4ae00049b62b29f",
+                                    "id": "4443396b85a4461fb905cbfeda772423",
                                     "time_offset": 110390000,
                                     "values": [
                                         1.0
@@ -989,7 +1005,7 @@
                                         "x": 0.0,
                                         "y": 0.0
                                     },
-                                    "id": "e61a0e28da87446d8c0ad7982ca59427",
+                                    "id": "f3a2cbaa43264b9ea3623053dbe5942f",
                                     "time_offset": 111990000,
                                     "values": [
                                         0.0
@@ -1008,7 +1024,7 @@
                     "speed": 1.0,
                     "volume": 1.0,
                     "extra_material_refs": [
-                        "5fb5396bba5e4b6cbbf253f0eb120865"
+                        "12223959e71643f693bac06f417bcf5b"
                     ],
                     "is_tone_modify": false,
                     "clip": {
@@ -1044,7 +1060,7 @@
         {
             "attribute": 0,
             "flag": 0,
-            "id": "3659c2808f484f95800d40f4a5b59402",
+            "id": "3217f61765c54da48b7a9d54b1b6ddc9",
             "is_default_name": false,
             "name": "text_header_1",
             "segments": [
@@ -1061,8 +1077,8 @@
                     "track_attribute": 0,
                     "track_render_index": 0,
                     "visible": true,
-                    "id": "cfe079f470a94592b7d7668964878840",
-                    "material_id": "bb0ba47b7b194e28a46180f8fe8c1980",
+                    "id": "ce687383a5134e0ebaa6963af6374926",
+                    "material_id": "12dbbf78a93c4e81af2838961ee33c87",
                     "target_timerange": {
                         "start": 0,
                         "duration": 111990000
@@ -1073,7 +1089,7 @@
                     "speed": 1.0,
                     "volume": 1.0,
                     "extra_material_refs": [
-                        "b299914477bc4ea393fcfe527728eb3b"
+                        "db9a0ed9d3f8483aad837d13cd132ce1"
                     ],
                     "is_tone_modify": false,
                     "clip": {
@@ -1104,7 +1120,7 @@
         {
             "attribute": 0,
             "flag": 0,
-            "id": "40c8371613d14ea1828d724aeb92d24e",
+            "id": "24331914544c4d8bb82cbd4d640e35d1",
             "is_default_name": false,
             "name": "text_header_2",
             "segments": [
@@ -1121,8 +1137,8 @@
                     "track_attribute": 0,
                     "track_render_index": 0,
                     "visible": true,
-                    "id": "13cddab306bc42299a0e3f14540c5d08",
-                    "material_id": "40b902b6d35245078393b4faeaeee0fe",
+                    "id": "ca8fb14146514b1393a841f2e1287410",
+                    "material_id": "b59612a9cf4e4e27a37767f65fcf5b0c",
                     "target_timerange": {
                         "start": 0,
                         "duration": 111990000
@@ -1133,7 +1149,7 @@
                     "speed": 1.0,
                     "volume": 1.0,
                     "extra_material_refs": [
-                        "634919ad935b458492eb1cb4cd498c76"
+                        "9a871f53d09747c8aa34c18486499ca4"
                     ],
                     "is_tone_modify": false,
                     "clip": {
@@ -1164,7 +1180,7 @@
         {
             "attribute": 0,
             "flag": 0,
-            "id": "eef248aa46d64a7398e34fb2d737d157",
+            "id": "c78fd41258294c7d90f7dcde9288f332",
             "is_default_name": false,
             "name": "text_hook",
             "segments": [
@@ -1181,8 +1197,8 @@
                     "track_attribute": 0,
                     "track_render_index": 0,
                     "visible": true,
-                    "id": "b24d8daffc2c47c09a262b44efbd217b",
-                    "material_id": "6b7a8e068e17482a8d78ba09738ffa5b",
+                    "id": "5771cf540da84f448591d1b2aa0758a4",
+                    "material_id": "51bb7ed11c0c43fd9e902caf200d4562",
                     "target_timerange": {
                         "start": 0,
                         "duration": 17000000
@@ -1193,8 +1209,8 @@
                     "speed": 1.0,
                     "volume": 1.0,
                     "extra_material_refs": [
-                        "2d2383af743c4136bf897011ca93f348",
-                        "bf1cf3dc85d34b059c93167c36bb43fc"
+                        "2109f5acee08402685027e1c3f096466",
+                        "634d978e196b497b802073141e3e4e95"
                     ],
                     "is_tone_modify": false,
                     "clip": {
@@ -1225,7 +1241,7 @@
         {
             "attribute": 0,
             "flag": 0,
-            "id": "5c8371c041f041f0accbefdbff8356ac",
+            "id": "6a735633711b4a0fa78feee759816f5f",
             "is_default_name": false,
             "name": "text_cards",
             "segments": [
@@ -1242,8 +1258,8 @@
                     "track_attribute": 0,
                     "track_render_index": 0,
                     "visible": true,
-                    "id": "66ee9a3bb97b40d8ab70aeb177e6d252",
-                    "material_id": "e7c1c0a272ba4610aac2ae289434d7c3",
+                    "id": "2d714d88c6ee4068a6efcdff0432446d",
+                    "material_id": "9ce6942263c24a869c719d17e7675248",
                     "target_timerange": {
                         "start": 800000,
                         "duration": 12700000
@@ -1254,8 +1270,8 @@
                     "speed": 1.0,
                     "volume": 1.0,
                     "extra_material_refs": [
-                        "1045ec73986f45959f5ebc0ae7b72e6b",
-                        "7ef3185236484a4b9c1485796138eb37"
+                        "388683e7cdb4439abd586cc4e45e2663",
+                        "c05df8bd1053411ab4f83a18b0fdc3bf"
                     ],
                     "is_tone_modify": false,
                     "clip": {
@@ -1293,8 +1309,8 @@
                     "track_attribute": 0,
                     "track_render_index": 0,
                     "visible": true,
-                    "id": "471abc46abbc4ece8b82fbe5e1fb9542",
-                    "material_id": "d5e1599c4724469e8ecfc86206a26949",
+                    "id": "67a93cf72cbd4b4e8231c9dcb3f981f4",
+                    "material_id": "74ad63162e1544e085c53ad14e62675b",
                     "target_timerange": {
                         "start": 13500000,
                         "duration": 12500000
@@ -1305,8 +1321,8 @@
                     "speed": 1.0,
                     "volume": 1.0,
                     "extra_material_refs": [
-                        "c96b6de76f194052bea00edfe38bd2bc",
-                        "bed5fb768e0c4baf900fbf214ae6502a"
+                        "f9a4b608dcd54c6f866ab0185adc6fcc",
+                        "58df4ed8ca7948d99a70f55d47a84add"
                     ],
                     "is_tone_modify": false,
                     "clip": {
@@ -1344,8 +1360,8 @@
                     "track_attribute": 0,
                     "track_render_index": 0,
                     "visible": true,
-                    "id": "6e5812d9130544a4a39ba618935851ff",
-                    "material_id": "727b147fba434e2995f04ec601c53356",
+                    "id": "804e1450544e433ba497cfa810437718",
+                    "material_id": "353a9538f34a4a0d807fed5eced2cafd",
                     "target_timerange": {
                         "start": 26000000,
                         "duration": 12000000
@@ -1356,8 +1372,8 @@
                     "speed": 1.0,
                     "volume": 1.0,
                     "extra_material_refs": [
-                        "b7c4b92f79a7416c87d43233a3b0c899",
-                        "75aff5687dd64d48a41be6c2d4e9921f"
+                        "01f978b8145e4083ab1eb2c7baf7c7e9",
+                        "2a9883a4eab745adbf471247560fa32e"
                     ],
                     "is_tone_modify": false,
                     "clip": {
@@ -1395,8 +1411,8 @@
                     "track_attribute": 0,
                     "track_render_index": 0,
                     "visible": true,
-                    "id": "6f6f5f3a26f2476eb105ffc97442227d",
-                    "material_id": "5e2de0901f0c4b3982fcc2f5b8c8a03a",
+                    "id": "a23f04c35c2a4e3ebab6e7854c268875",
+                    "material_id": "3c339a5492c14ac2bf884f957e866ac3",
                     "target_timerange": {
                         "start": 38000000,
                         "duration": 12000000
@@ -1407,8 +1423,8 @@
                     "speed": 1.0,
                     "volume": 1.0,
                     "extra_material_refs": [
-                        "01dfa0837e444dc78f95b2b83f2fa333",
-                        "7771a776c2b544bb840a57764801b8ee"
+                        "dedeb1bbdd8b41988cf79d13c0877df1",
+                        "a400e21efce1435a8b4a992995f81df2"
                     ],
                     "is_tone_modify": false,
                     "clip": {
@@ -1446,8 +1462,8 @@
                     "track_attribute": 0,
                     "track_render_index": 0,
                     "visible": true,
-                    "id": "2952acff6b8a4d65b974adf5283a4ffc",
-                    "material_id": "4b00d8187c3e431f8ce6865d960bd089",
+                    "id": "0485aec81b834ff381a96ac086770df4",
+                    "material_id": "36bfa799e75b4353909b89b089d884fc",
                     "target_timerange": {
                         "start": 50000000,
                         "duration": 12000000
@@ -1458,8 +1474,8 @@
                     "speed": 1.0,
                     "volume": 1.0,
                     "extra_material_refs": [
-                        "47d296c489c54a19922ebe102dc6d83d",
-                        "2dbd60534b544b72aacc80a3beaf53da"
+                        "f16c9ff428504004a3839fae6f9500a2",
+                        "4617c626657e44c380b1c61b63a2c973"
                     ],
                     "is_tone_modify": false,
                     "clip": {
@@ -1497,8 +1513,8 @@
                     "track_attribute": 0,
                     "track_render_index": 0,
                     "visible": true,
-                    "id": "5f0d5b30dea64de182fe3f50bfd471fd",
-                    "material_id": "24901b17f4aa4f38b600395b7840467c",
+                    "id": "6b5060584299462ba41ff19a1752efa3",
+                    "material_id": "01a2a8925a364395aed395ee3aca8a5c",
                     "target_timerange": {
                         "start": 62000000,
                         "duration": 16000000
@@ -1509,8 +1525,8 @@
                     "speed": 1.0,
                     "volume": 1.0,
                     "extra_material_refs": [
-                        "9c2aee4dd2bc44b4af4151580ba4a0c1",
-                        "52b1503c8d14460287e3ee0c3ac14f9d"
+                        "d911fde3b65a4529bd25307ee68051de",
+                        "598c66585af6423a8970b5fbf7a3db4d"
                     ],
                     "is_tone_modify": false,
                     "clip": {
@@ -1548,8 +1564,8 @@
                     "track_attribute": 0,
                     "track_render_index": 0,
                     "visible": true,
-                    "id": "74a7180debfe4d0fba95bf5b009a9fdb",
-                    "material_id": "9b80bb325eae4191aa7c569a481b4a1c",
+                    "id": "e2aac82e3aba4c4d9dbbe882b8d63fd1",
+                    "material_id": "3f95fbdaf43248ddb3676aecfbc8bb0b",
                     "target_timerange": {
                         "start": 78000000,
                         "duration": 16000000
@@ -1560,8 +1576,8 @@
                     "speed": 1.0,
                     "volume": 1.0,
                     "extra_material_refs": [
-                        "b9e325f23cf74a509ff81058c4891b8d",
-                        "01913972a2af4ba3b2845dd82ef3c2ab"
+                        "23dca830f69949d6a382e341c7f1fb4d",
+                        "df3ec5c03eed475fb07fb3d6ba679993"
                     ],
                     "is_tone_modify": false,
                     "clip": {
@@ -1599,8 +1615,8 @@
                     "track_attribute": 0,
                     "track_render_index": 0,
                     "visible": true,
-                    "id": "982b12596168490f83d1cdb9ec639fdc",
-                    "material_id": "8c576f45c141405b80204940c70bc054",
+                    "id": "1f5e7a2938e14b579c7cc3abd82f9016",
+                    "material_id": "5611bdde1d034075a56a940d4a4d18e3",
                     "target_timerange": {
                         "start": 94000000,
                         "duration": 16500000
@@ -1611,8 +1627,8 @@
                     "speed": 1.0,
                     "volume": 1.0,
                     "extra_material_refs": [
-                        "3b52f677e9ed4079981875764b714796",
-                        "36c12bfb3c1643029161e3a52c12795a"
+                        "d4025eb56ef34873a3532523d1aa737f",
+                        "3b45fbaedbb547ea9a2a49ac7abb5d89"
                     ],
                     "is_tone_modify": false,
                     "clip": {
