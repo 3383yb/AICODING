@@ -27,16 +27,16 @@ description: 专注后期剪辑工程、FFmpeg/剪映双轨出片与多维自动
 - **角标与水印 100% 像素复刻**：在标杆占位复刻阶段，凡使用 `音乐：心灵的避风港` 或 `@我爱肖邦 / 1970`，**默认强制走 `mode: "asset"`**，复用 `production/assets/brand_eyebrow.png` 与 `brand_watermark.png`（由 `scripts/extract_brand_assets.py` 直接从参考视频纯黑淡出尾帧提取），**禁止用系统字体近似替代**。未来切换自有视频号品牌时，可在 `job.json` 切换 `mode: "text"` 或提供自定义 PNG 资产。
 - **默认字体**：
   - 主标题 & 开场钩子：`C:\Windows\Fonts\msyh.ttc`（微软雅黑常规，干净克制，避免 `msyhbd.ttc` 过度敦实发粗；旧版 `v1.0` job 显式指定的字体仍保持兼容）。
-  - 底部乐评卡：**剪映茶山 9 号（见下方 v3 铁律，强制覆盖旧默认）**；旧默认 `SIMLI.TTF`（隶书）/ 回退 `STKAITI.TTF` 仅作缺字兜底参考。
+  - 底部乐评卡：**墩墩体 9 号（见下方 v3 铁律，强制覆盖旧默认）**；旧默认 `SIMLI.TTF`（隶书）/ 回退 `STKAITI.TTF` 仅作缺字兜底参考。
 - **排版与安全区**：`scripts/video_common.py` 内置中文 **避头标点、避尾标点、防孤字换行（末行 ≤ 2 字自动回拉）**，底部文字须严格落在 `y < 1475`（绝不侵入微信视频号底部 UI 安全区 `y=1475..1919`）。
 - **水印片尾同步淡出**：当 `fade_out_sec > 0` 且 `watermark.fade_with_outro = true`（默认）时，水印与中心画面同步淡黑退场，避免黑底孤留白字水印。
 
-### 乐评字幕 v4 铁律（用户定制，覆盖 10 样本实测排版）
+### 乐评字幕 v5 铁律（用户定制 + 标杆逐字校正，覆盖 10 样本实测排版）
 - **每行 ≤15 汉字**（按可见非空白字符计，v4 由 ≤25 收紧），每卡最多 3 行；仅通过自动软换行适配，不改变字号。
-- **字号固定 9 号（标杆像素标定）**：剪映草稿 `TextStyle(size=9.0)`，FFmpeg 成片 PNG **固定 56px / 行距 55px**（由标杆视频实测标定：茶山 9 号 15 汉字约占 73% 屏宽、墨迹高 39–45px，手工与成片双轨视觉一致），**不得随文案长短自动缩放字号**；安全区 `y <= 1475`。
+- **字号固定 9 号（标杆像素标定）**：剪映草稿 `TextStyle(size=9.0)`，FFmpeg 成片 PNG **固定 48px / 行距 54px**（由标杆视频《土耳其进行曲》实测标定：墩墩体 48px 同句行宽 780px 对标杆 786px、墨迹高 39–46px、15 字约占 73% 屏宽，手工与成片双轨视觉一致），**不得随文案长短自动缩放字号**；安全区 `y <= 1475`。
 - **去除硬回车**：`jobs/*.json` 中卡片 `text` 与剪映草稿 `content.text` 一律无 `\n` / `\r`；断行完全由 `wrap_cjk_text_v2`（FFmpeg 轨）与剪映自动换行产生。若接到的旧 job 仍含 `\n`，规范化层会自动剥离，不视为文案改写。
 - **左对齐**：FFmpeg PNG 与剪映 `text_cards` 轨统一左对齐（`align=left` / `alignment=0`），忽略 job 中的 `align: "center"`。
-- **剪映茶山 9 号**：底卡字体强制为 `剪映茶山`（资源 ID `7525742822708808970`，从本机剪映字体缓存自动定位 TTF 用于 PNG 渲染），剪映草稿 `TextStyle(size=9.0)`；**禁止回退为隶书 `点字小隶书` 或其他字体/字号**。
+- **墩墩体 9 号（v5 字体纠错）**：底卡字体强制为 `墩墩体`（汉仪墩墩体，资源 ID `7043772438898807304`，`FontType.墩墩体`；FFmpeg PNG 固定使用项目随包字体 `production/assets/fonts/DunDunTi.ttf`），剪映草稿 `TextStyle(size=9.0)`。**纠错依据**：此前记为「剪映茶山」`7525742822708808970`，其缓存 `font.ttf` 家族名为 `JYchashan`，是带书法笔锋的装饰体；与标杆视频逐字比对确认标杆字形实为 `HelloFont ID DunDunTi.ttf`（汉仪墩墩体），故更正字体名、资源 ID 与 PNG 字号以消除「名称字号对、显示字形不对」。**禁止回退为 JYchashan、隶书 `点字小隶书` 或其他字体/字号**。
 
 ---
 
@@ -57,7 +57,7 @@ description: 专注后期剪辑工程、FFmpeg/剪映双轨出片与多维自动
 
 ### 阶段 1：接单与前置校验（`--dry-run`）
 1. 读取 `jobs/<piece>.json` 与 `research/specs/style_spec.json`。
-2. 运行干跑校验，自动检查素材时长、茶山字体存在性、缺字告警、无硬回车、每行 ≤15 汉字、固定 56px/9 号字号、左对齐、中文避头尾/孤字警告、卡片安全区（`y <= 1475`）与品牌贴图模式：
+2. 运行干跑校验，自动检查素材时长、墩墩体字体存在性、缺字告警、无硬回车、每行 ≤15 汉字、固定 48px/9 号字号、左对齐、中文避头尾/孤字警告、卡片安全区（`y <= 1475`）与品牌贴图模式：
 ```powershell
 C:\Users\KK\miniforge3\python.exe scripts/render_video.py --job jobs/<piece>.json --dry-run
 ```
@@ -72,7 +72,7 @@ C:\Users\KK\miniforge3\python.exe scripts/render_video.py --job jobs/<piece>.jso
 ```powershell
 C:\Users\KK\miniforge3\python.exe scripts/export_jianying_draft.py --job jobs/<piece>.json
 ```
-剪映草稿轨道结构（自底向上）：`video_main`（可自由左右拖拽微调构图 + 叠化转场）→ `video_matte`（上下黑框遮罩）→ `brand_eyebrow`（像素级品牌贴图）→ `brand_watermark`（像素级水印，片尾同步淡出）→ `text_header_1/2`（原生可编辑标题）→ `text_hook`（原生可编辑钩子）→ `text_cards`（原生可编辑连续文本乐评卡，剪映茶山 9 号、左对齐、自动软换行 ≤15 字/行）→ 可选 `text_labels` / `text_form_cues` / `text_lyrics`。
+剪映草稿轨道结构（自底向上）：`video_main`（可自由左右拖拽微调构图 + 叠化转场）→ `video_matte`（上下黑框遮罩）→ `brand_eyebrow`（像素级品牌贴图）→ `brand_watermark`（像素级水印，片尾同步淡出）→ `text_header_1/2`（原生可编辑标题）→ `text_hook`（原生可编辑钩子）→ `text_cards`（原生可编辑连续文本乐评卡，墩墩体 9 号、左对齐、自动软换行 ≤15 字/行）→ 可选 `text_labels` / `text_form_cues` / `text_lyrics`。
 
 **同步目录补齐与打开验收**：草稿同步至 `C:\Users\admin\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\<job_name>\` 时，若自包含草稿目录含 `assets/`，须一并复制该子目录，避免剪映按相对路径解析 overlay 时丢素材；同步副本的 `draft_meta_info.json` 中 `draft_fold_path` 指向同步目录，而 `draft_content.json` 的素材路径为绝对路径，两者均须存在。用户要求在剪映中打开草稿时，启动 `JianyingPro.exe` 后在首页「本地草稿」双击对应条目，并核对：顶部草稿名、右侧草稿参数（路径/时长/分辨率）、时间线轨道与卡片文案、预览无「素材文件未找到」提示；若剪映已打开旧版草稿需重启或重新进入草稿页刷新。
 
@@ -84,7 +84,7 @@ C:\Users\KK\miniforge3\python.exe scripts/qc_video.py --job jobs/<piece>.json --
 核验项：
 1. **技术规格（`ffprobe`）**：`1080×1920`、`29–30 fps`、`h264 / yuv420p`、`aac / 44100 Hz / 2ch`、时长误差 `≤ 0.30s`。
 2. **音频响度与静音**：均值目标接近 **`-16.2 dB`**（理想区间 `-17.2 ~ -15.5 dB`），峰值 **`≤ -0.2 dB`**（不破音、标杆中位 `-0.7 dB`），报告静音段位置。
-3. **排版与品牌一致性**：确认 `brand_eyebrow` 与 `brand_watermark` 命中 `asset` 模式、底卡命中 `card_font_chashan` / `card_font_size_px`（PNG 固定 56px = 剪映 9 号，15 字约占 73% 屏宽）/ `card_no_hard_returns` / `card_max_chars_per_line` / `card_align_left` / `jianying_card_style`（剪映茶山 9 号、左对齐、无硬回车）、无缺字、无孤字/避头尾违规、底卡下沿 `y <= 1475`。
+3. **排版与品牌一致性**：确认 `brand_eyebrow` 与 `brand_watermark` 命中 `asset` 模式、底卡命中 `card_font_dundun` / `card_font_size_px`（PNG 固定 48px = 剪映 9 号，15 字约占 73% 屏宽）/ `card_no_hard_returns` / `card_max_chars_per_line` / `card_align_left` / `jianying_card_style`（墩墩体 9 号、左对齐、无硬回车）、无缺字、无孤字/避头尾违规、底卡下沿 `y <= 1475`。
 4. **剪映草稿完整性**：确认 `draft_content.json` 轨道非空、所有引用素材路径存在、时长一致；若 job 配置了 `source_blur_regions`，须同时通过 `jianying_source_blur_masks`（草稿引用模糊后源片）。
 5. **关键帧视觉质检（必须用 `read_file` 查看）**：打开 `production/work/<job_name>_verify/qc_contact_sheet.jpg`（必要时单查 `01_hook_in.jpg`、`04_card_longest.jpg`、`07_outro_fade.jpg`），确认角标与水印字体和历史素材一致、标题清爽居中、底卡清晰不越界、钩子退场自然、片尾视频与水印同步淡出，以及原片台标/外语字幕的局部模糊蒙版干净无漏出。
 

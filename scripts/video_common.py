@@ -35,7 +35,7 @@ DEFAULT_FONTS: dict[str, str] = {
     "hook": r"C:\Windows\Fonts\msyh.ttc",
     "watermark": r"C:\Windows\Fonts\STXINGKA.TTF",
     "watermark_year": r"C:\Windows\Fonts\simkai.ttf",
-    "card": r"C:\Windows\Fonts\SIMLI.TTF",
+    "card": str(PROJECT_ROOT / "production" / "assets" / "fonts" / "DunDunTi.ttf"),
     "card_fallback": r"C:\Windows\Fonts\STKAITI.TTF",
     "label": r"C:\Windows\Fonts\msyh.ttc",
     "lyrics": r"C:\Windows\Fonts\msyh.ttc",
@@ -56,39 +56,37 @@ CARD_CANVAS_Y = 1308
 CARD_CANVAS_H = 200
 CARD_SAFE_BOTTOM_Y = 1475
 
-# User-mandated bottom commentary subtitle spec (v3, overrides v2 benchmark observations)
-CARD_FONT_NAME = "剪映茶山"
-CARD_FONT_RESOURCE_ID = "7525742822708808970"
+# User-mandated bottom commentary subtitle spec (v5, pixel-verified against benchmark 《土耳其进行曲》)
+# Font identity correction: the benchmark subtitle glyphs are 汉仪墩墩体 (HelloFont ID DunDunTi),
+# NOT the calligraphic JYchashan TTF behind legacy resource id 7525742822708808970 ("剪映茶山").
+# DunDunTi at 48px reproduces the benchmark line width (780px vs 786px) and glyph shapes exactly.
+CARD_FONT_NAME = "墩墩体"
+CARD_FONT_RESOURCE_ID = "7043772438898807304"
 CARD_FONT_SIZE_JY = 9.0
-CARD_FONT_SIZE_PX = 56  # Calibrated against benchmark video: 剪映茶山 9号 => 15 chars ≈ 73% screen width
-CARD_FONT_PITCH_PX = 55  # Benchmark line pitch ~57px, tuned to keep 3 lines inside y<=1475
+CARD_FONT_SIZE_PX = 48  # Benchmark-calibrated: DunDunTi 48px => 15 chars ≈ 73% screen width
+CARD_FONT_PITCH_PX = 54  # Tuned to keep 3 lines of ink inside y<=1475 (benchmark pitch ~57px)
 CARD_MAX_CHARS_PER_LINE = 15
 CARD_DEFAULT_ALIGN = "left"
 CARD_FONT_SIZE_CANDIDATES = ((CARD_FONT_SIZE_PX, CARD_FONT_PITCH_PX),)
+CARD_FONT_FILE = PROJECT_ROOT / "production" / "assets" / "fonts" / "DunDunTi.ttf"
 
 
 def resolve_chashan_font_path() -> str | None:
-    """Locate the local 剪映茶山 TTF from JianyingPro font cache or 字幕茶山 preset."""
+    """Locate the benchmark-verified 墩墩体 TTF (project asset first, JianyingPro cache fallback)."""
+    if CARD_FONT_FILE.is_file():
+        return str(CARD_FONT_FILE)
     local = os.environ.get("LOCALAPPDATA")
     if not local:
         return None
     jy_root = Path(local) / "JianyingPro" / "User Data"
-    cache_dir = jy_root / "Cache" / "effect" / CARD_FONT_RESOURCE_ID
-    if cache_dir.is_dir():
-        for f in sorted(cache_dir.rglob("font.ttf")):
-            if f.is_file():
-                return str(f)
-    preset = jy_root / "Presets" / "Text_V2" / "字幕茶山.textpreset"
-    if preset.is_file():
-        try:
-            data = json.loads(preset.read_text(encoding="utf-8"))
-            for res in data.get("resources", []):
-                p = Path(res.get("file_path", ""))
-                if str(CARD_FONT_RESOURCE_ID) in str(res.get("resource_id", "")) and p.is_file():
-                    return str(p)
-        except Exception:
-            pass
+    for p in sorted((jy_root / "Cache" / "AITextTemplate" / "Resource").rglob("*DunDunTi.ttf")):
+        if p.is_file():
+            return str(p)
     return None
+
+
+# Backward-compatible alias for callers using the older name
+resolve_card_font_path = resolve_chashan_font_path
 
 
 def resolve_project_path(raw: str | Path) -> Path:
@@ -561,11 +559,11 @@ def normalize_job_v2(job: dict[str, Any], spec: dict[str, Any]) -> dict[str, Any
     for k, v in (job.get("fonts") or {}).items():
         if v:
             fonts[k] = str(v)
-    chashan_path = resolve_chashan_font_path()
-    if chashan_path:
-        fonts["card"] = chashan_path
+    card_font_path = resolve_chashan_font_path()
+    if card_font_path:
+        fonts["card"] = card_font_path
     else:
-        print("[warn] 剪映茶山 font not found in JianyingPro cache; card font falls back to configured font.", file=sys.stderr)
+        print(f"[warn] {CARD_FONT_NAME} font not found; card font falls back to configured font.", file=sys.stderr)
 
     # Header normalization
     raw_hdr = job.get("header", {})

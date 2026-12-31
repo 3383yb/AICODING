@@ -446,11 +446,14 @@ def export_draft(
             hook_seg.add_animation(anim, duration=min(hd, us(hook["fade_out_sec"])))
         script.add_segment(hook_seg, "text_hook")
 
-    # 7. Track: text_cards (剪映茶山 9号, left-aligned, no hard returns, <=25 chars/line)
+    # 7. Track: text_cards (墩墩体 9号, left-aligned, no hard returns, <=15 chars/line)
     card_font_meta = (
         getattr(FontType, CARD_FONT_NAME).value
         if hasattr(FontType, CARD_FONT_NAME)
         else EffectMeta(CARD_FONT_NAME, False, CARD_FONT_RESOURCE_ID, "", "", [])
+    )
+    assert card_font_meta.resource_id == CARD_FONT_RESOURCE_ID, (
+        f"Jianying font resource mismatch: {card_font_meta.resource_id} != {CARD_FONT_RESOURCE_ID}"
     )
     card_texts = [c["text"] for c in norm["cards"]]
     card_font_path, _ = resolve_card_font(norm["fonts"], card_texts)
@@ -553,6 +556,14 @@ def export_draft(
             src = draft_dir / fname
             if src.is_file():
                 shutil.copy2(src, synced_path / fname)
+        # Keep self-contained assets alongside the synced draft so relative paths never dangle
+        src_assets = draft_dir / "assets"
+        if src_assets.is_dir():
+            dst_assets = synced_path / "assets"
+            dst_assets.mkdir(parents=True, exist_ok=True)
+            for af in src_assets.iterdir():
+                if af.is_file():
+                    shutil.copy2(af, dst_assets / af.name)
         # Update synced meta fold path (do NOT touch root_meta_info.json to prevent corruption)
         s_meta = synced_path / "draft_meta_info.json"
         if s_meta.is_file():
