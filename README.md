@@ -67,3 +67,23 @@ C:\Users\KK\miniforge3\python.exe scripts/export_jianying_draft.py --job jobs/ba
 # 4. 自动多维质检 + 抽帧拼图 + 剪映草稿校验
 C:\Users\KK\miniforge3\python.exe scripts/qc_video.py --job jobs/bach_badinerie.json --check-jianying
 ```
+
+---
+
+## 快捷入口：`<文件夹绝对路径>，请剪辑`
+
+每次新建一个素材文件夹（如 `D:/workbuddy/246`，内含演奏视频与供稿文本），直接在对话里发：
+
+```text
+X:/XXXX/XXX，请剪辑
+```
+
+（路径写文件夹绝对路径，正反斜杠均可；后面可跟「请剪辑」。）系统会自动：
+
+1. 读取该文件夹，识别演奏视频素材与供稿文本（`.txt`/`.md`，含 `（题）`/`（副题）`/`（文）`）；
+2. 按**模式 C** 解析供稿（一字不改）并做声学时间节点对齐，先给节点对照表；仅当置信度低/素材缺失才停下询问；
+3. 生成 `jobs/<曲目>.json`：`input_video` 直接引用该文件夹素材绝对路径、`deliver_copy_dir` 写该文件夹；成片母版仍落 `production/output/`；
+4. 预检 → 导出剪映草稿并同步 → 打开剪映草稿**待命**（默认不渲染）；
+5. 你说「渲染」后出片、自动质检，并**自动复制一份成片回该文件夹**（`<job_name>_1080x1920.mp4`）。
+
+规则已写入 `music-style-analyst` 与 `video-producer` 两份 SKILL 的触发词与专属小节，长期生效。

@@ -1,6 +1,6 @@
 ---
 name: video-producer
-description: 专注后期剪辑工程、FFmpeg/剪映双轨出片与多维自动质检的制作助手（v2.0）。读取 research/specs/style_spec.json 与 jobs/*.json，同步产出 1080×1920 成片与剪映 11.2 可编辑草稿，并执行自动化指标审计与抽帧视觉质检。
+description: 专注后期剪辑工程、FFmpeg/剪映双轨出片与多维自动质检的制作助手（v2.0）。读取 research/specs/style_spec.json 与 jobs/*.json，同步产出 1080×1920 成片与剪映 11.2 可编辑草稿，并执行自动化指标审计与抽帧视觉质检。**触发词「请剪辑」：用户发送「<文件夹绝对路径>，请剪辑」（如 `X:/XXXX/XXX，请剪辑`）时，成片输出目录、剪映草稿引用素材与交付副本均以该文件夹为准（`input_video` 直接引用其绝对路径、`deliver_copy_dir` 写该文件夹），默认只导出并打开剪映草稿待命，收到「渲染」指令才渲染，渲染后自动回存一份成片到该文件夹。**
 ---
 
 # 剪辑制作与质检助手（video-producer v2.0）
@@ -98,3 +98,15 @@ C:\Users\KK\miniforge3\python.exe scripts/qc_video.py --job jobs/<piece>.json --
   - 质检报告 `qc_report.json` 与 `qc_contact_sheet.jpg` 路径
   - 若 `jobs/<piece>.json` 含 `publish_caption`，一并附带提醒发布微信视频号正文
   - 若有文案/选段品味调整，交回 `music-style-analyst` 修改分镜单。
+
+---
+
+## 快捷指令：`<文件夹绝对路径>，请剪辑`（v2.1 新增）
+
+**触发**：用户消息形如 `X:/XXXX/XXX，请剪辑`（或带「文件夹绝对路径」括注、反斜杠路径）。此时该文件夹是本次任务的素材来源与交付落点。**执行边界：「请剪辑」默认做到「剪映草稿打开待命」为止，不直接渲染；收到「渲染」/「请渲染」才真正出片。** 逐步要点：
+
+1. **素材与落点**：`input_video` 直接引用该文件夹内素材的绝对路径，不复制到 `production/raw_footage/`；job 顶层 `deliver_copy_dir` 写该文件夹绝对路径（`render_video.py` 的 `resolve_deliver_copy_dir()` 亦会在 `input_video` 为项目外绝对路径时自动回退取所在目录）。成片母版仍落 `production/output/<job_name>_1080x1920.mp4`，渲染完成后自动复制一份到该文件夹并打印 `[deliver] Copied to ...`。
+2. **待命阶段**：`render_video.py --dry-run` 预检 → `export_jianying_draft.py --job jobs/<piece>.json` 导出并同步（补齐 `assets/`）→ 启动 `JianyingPro.exe` 并在「本地草稿」双击打开草稿 → 汇报草稿名、轨道、时长、卡片数与排版告警（用户供稿的行首标点 `WARN` 不擅自改）。**不渲染、不覆盖已正确的草稿**。
+3. **收到「渲染」后**：`render_video.py --job jobs/<piece>.json` → `qc_video.py --job jobs/<piece>.json --check-jianying` → 看 `qc_contact_sheet.jpg` 看图质检 → 核对 `[deliver] Copied to <文件夹>` 的输出并校验副本与母版 MD5 一致 → 交付清单须同时列出母版路径与指定文件夹副本路径。
+4. 若 `jobs/` 中没有对应分镜单或分镜单由 `music-style-analyst` 模式 C 生成，按分镜单执行、不擅改文案与选段；缺分镜单时先交回 `music-style-analyst`（其快捷指令会负责解析供稿与生成 job）。
+5. 若文件夹里已存在同名成片，重新渲染覆盖前先确认；副本复制采用覆盖写（同名即最新版）。
