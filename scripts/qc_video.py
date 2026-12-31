@@ -319,11 +319,11 @@ def run_qc(
         "PASS" if not missing_glyphs else "FAIL",
         f"font={card_font_path}, missing={missing_glyphs}" + (f" ({'; '.join(font_notes)})" if font_notes else ""),
     )
-    expected_font_path = resolve_chashan_font_path()
+    chashan_path = resolve_chashan_font_path()
     add_check(
-        checks, "card_font_dundun",
-        "PASS" if (expected_font_path and Path(card_font_path).resolve() == Path(expected_font_path).resolve()) else "FAIL",
-        f"expected {CARD_FONT_NAME} ({expected_font_path}), got {card_font_path}",
+        checks, "card_font_chashan",
+        "PASS" if (chashan_path and Path(card_font_path).resolve() == Path(chashan_path).resolve()) else "FAIL",
+        f"expected {CARD_FONT_NAME} ({chashan_path}), got {card_font_path}",
     )
     hard_returns = [c["index"] + 1 for c in norm["cards"] if "\n" in c["text"] or "\r" in c["text"]]
     add_check(
