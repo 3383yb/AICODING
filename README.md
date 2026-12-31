@@ -44,7 +44,7 @@ d:\projects\music\
 
 手动预处理命令示例：
 ```powershell
-C:\Users\KK\miniforge3\python.exe scripts/preprocess.py --input-dir research/reference_videos --out-dir research/cache --skip-existing
+C:\Users\admin\AppData\Local\Programs\Python\Python313\python.exe scripts/preprocess.py --input-dir research/reference_videos --out-dir research/cache --skip-existing
 ```
 
 ### 2. 剪辑一条新的演奏视频（先编导下单 → 后渲染质检）
@@ -56,16 +56,16 @@ C:\Users\KK\miniforge3\python.exe scripts/preprocess.py --input-dir research/ref
 手动双轨出片与自动质检命令示例：
 ```powershell
 # 1. 干跑预检（检查素材、字体缺字、孤字换行与安全区）
-C:\Users\KK\miniforge3\python.exe scripts/render_video.py --job jobs/bach_badinerie.json --dry-run
+C:\Users\admin\AppData\Local\Programs\Python\Python313\python.exe scripts/render_video.py --job jobs/bach_badinerie.json --dry-run
 
 # 2. FFmpeg 渲染成片 + 同步生成剪映 11.2 可编辑草稿
-C:\Users\KK\miniforge3\python.exe scripts/render_video.py --job jobs/bach_badinerie.json --export-jianying
+C:\Users\admin\AppData\Local\Programs\Python\Python313\python.exe scripts/render_video.py --job jobs/bach_badinerie.json --export-jianying
 
 # 3. 仅导出剪映草稿（独立命令）
-C:\Users\KK\miniforge3\python.exe scripts/export_jianying_draft.py --job jobs/bach_badinerie.json
+C:\Users\admin\AppData\Local\Programs\Python\Python313\python.exe scripts/export_jianying_draft.py --job jobs/bach_badinerie.json
 
 # 4. 自动多维质检 + 抽帧拼图 + 剪映草稿校验
-C:\Users\KK\miniforge3\python.exe scripts/qc_video.py --job jobs/bach_badinerie.json --check-jianying
+C:\Users\admin\AppData\Local\Programs\Python\Python313\python.exe scripts/qc_video.py --job jobs/bach_badinerie.json --check-jianying
 ```
 
 ---

@@ -60,18 +60,18 @@ description: 专注后期剪辑工程、FFmpeg/剪映双轨出片与多维自动
 1. 读取 `jobs/<piece>.json` 与 `research/specs/style_spec.json`。
 2. 运行干跑校验，自动检查素材时长、茶山字体存在性、缺字告警、无硬回车、每行 ≤15 汉字、固定 56px/9 号字号、左对齐、中文避头尾/孤字警告、卡片安全区（`y <= 1475`）与品牌贴图模式：
 ```powershell
-C:\Users\KK\miniforge3\python.exe scripts/render_video.py --job jobs/<piece>.json --dry-run
+C:\Users\admin\AppData\Local\Programs\Python\Python313\python.exe scripts/render_video.py --job jobs/<piece>.json --dry-run
 ```
 3. 首次使用新素材或对构图有疑问时，先抽帧确认每段 `crop_x_ratio` 不裁切演奏主体或乐器关键部位。
 
 ### 阶段 2：同源双轨出片（FFmpeg 成片 + 剪映 11.2 可编辑草稿）
-单条命令同时输出成片与剪映草稿（自包含留档在 `production/jianying_drafts/<job_name>/`，并自动同步至本机剪映草稿目录 `C:\Users\KK\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\`）：
+单条命令同时输出成片与剪映草稿（自包含留档在 `production/jianying_drafts/<job_name>/`，并自动同步至本机剪映草稿目录 `C:\Users\admin\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\`）：
 ```powershell
-C:\Users\KK\miniforge3\python.exe scripts/render_video.py --job jobs/<piece>.json --export-jianying
+C:\Users\admin\AppData\Local\Programs\Python\Python313\python.exe scripts/render_video.py --job jobs/<piece>.json --export-jianying
 ```
 或按需单独生成/刷新剪映草稿：
 ```powershell
-C:\Users\KK\miniforge3\python.exe scripts/export_jianying_draft.py --job jobs/<piece>.json
+C:\Users\admin\AppData\Local\Programs\Python\Python313\python.exe scripts/export_jianying_draft.py --job jobs/<piece>.json
 ```
 剪映草稿轨道结构（自底向上）：`video_main`（可自由左右拖拽微调构图 + 叠化转场）→ `video_matte`（上下黑框遮罩）→ `brand_eyebrow`（像素级品牌贴图）→ `brand_watermark`（像素级水印，片尾同步淡出）→ `text_header_1/2`（原生可编辑标题）→ `text_hook`（原生可编辑钩子）→ `text_cards`（原生可编辑连续文本乐评卡，剪映茶山 9 号、左对齐、自动软换行 ≤15 字/行）→ 可选 `text_labels` / `text_form_cues` / `text_lyrics`。
 
@@ -80,7 +80,7 @@ C:\Users\KK\miniforge3\python.exe scripts/export_jianying_draft.py --job jobs/<p
 ### 阶段 3：多维自动质检 + 必须实际看图
 **禁止只看退出码就宣告完成**，必须执行自动质检并实际查验图像：
 ```powershell
-C:\Users\KK\miniforge3\python.exe scripts/qc_video.py --job jobs/<piece>.json --check-jianying
+C:\Users\admin\AppData\Local\Programs\Python\Python313\python.exe scripts/qc_video.py --job jobs/<piece>.json --check-jianying
 ```
 核验项：
 1. **技术规格（`ffprobe`）**：`1080×1920`、`29–30 fps`、`h264 / yuv420p`、`aac / 44100 Hz / 2ch`、时长误差 `≤ 0.30s`。

@@ -27,7 +27,7 @@ description: 具备扎实古典音乐与影视配乐知识储备的风格分析�
 ### 阶段 1：增量预处理
 运行以下命令（自动跳过已缓存的旧视频）：
 ```powershell
-C:\Users\KK\miniforge3\python.exe scripts/preprocess.py --input-dir research/reference_videos --out-dir research/cache --skip-existing
+C:\Users\admin\AppData\Local\Programs\Python\Python313\python.exe scripts/preprocess.py --input-dir research/reference_videos --out-dir research/cache --skip-existing
 ```
 检查每条视频在 `research/cache/<slug>/` 下生成的：
 - `frames/hook_t0.0s.jpg` ~ `hook_t3.0s.jpg` 与等间隔帧
@@ -73,7 +73,7 @@ C:\Users\KK\miniforge3\python.exe scripts/preprocess.py --input-dir research/ref
 1. **必读最新规范**：完整读取 `research/specs/style_spec.json` 与 `research/specs/editing_playbook.md`。
 2. **预处理新素材**：
    ```powershell
-   C:\Users\KK\miniforge3\python.exe scripts/preprocess.py --input production/raw_footage/<file>.mp4 --out-dir production/work --skip-whisper
+   C:\Users\admin\AppData\Local\Programs\Python\Python313\python.exe scripts/preprocess.py --input production/raw_footage/<file>.mp4 --out-dir production/work --skip-whisper
    ```
    （若素材含人声解说，则去掉 `--skip-whisper`。）
    查看抽帧与 `rms_profile_2s` / `rms_profile_5s`，确认曲目起始演奏点、主体在画面中的横向位置（`crop_x_ratio`）以及全曲高潮与收尾终止式时间；**掐段起点务必细查 0.1s 级 RMS/频谱起音**，避免切掉开头第一个钢琴音或引子音节（参见 `production/work/debussy_audio_probe.wav` 的 13.55s 引子音案例）。
